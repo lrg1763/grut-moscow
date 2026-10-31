@@ -7,16 +7,16 @@ export const translations = {
     pageTitleBanquets: 'Банкеты в ресторане ГРЮТ',
     pageTitleGallery: 'Галерея ресторана ГРЮТ',
     pageTitleEvents: 'События в ресторане ГРЮТ',
-    pageTitleLoyalty: 'Карта лояльности — ресторан ГРЮТ',
+    pageTitleLoyalty: 'Карта лояльности ресторан ГРЮТ',
     pageTitleCocktails: 'Коктейльная карта ресторана ГРЮТ',
     pageTitleContacts: 'Контакты ресторана ГРЮТ',
     pageTitleBooking: 'Бронь стола в ресторане ГРЮТ',
-    pageTitlePrivacy: 'Политика конфиденциальности — ресторан ГРЮТ',
-    pageTitlePersonalData: 'Политика обработки персональных данных — ресторан ГРЮТ',
+    pageTitlePrivacy: 'Политика конфиденциальности ресторан ГРЮТ',
+    pageTitlePersonalData: 'Политика обработки персональных данных ресторан ГРЮТ',
     pageDescriptionHome: 'Ресторан ГРЮТ на юге Москвы: меню, коктейли и банкеты.',
     pageDescriptionAbout: 'О ресторане ГРЮТ: атмосфера, сервис и подход к кухне.',
     pageDescriptionMenu: 'Основное меню ресторана ГРЮТ: авторские блюда и популярные позиции',
-    pageTitleDownloadMenu: 'Скачать меню — ГРЮТ',
+    pageTitleDownloadMenu: 'Скачать меню ГРЮТ',
     pageDescriptionDownloadMenu: 'Скачайте PDF основного, коктейльного и детского меню ресторана ГРЮТ.',
     pageDescriptionBanquets: 'Банкеты и мероприятия в ресторане ГРЮТ: форматы, вместимость и сервис.',
     pageDescriptionGallery: 'Галерея ресторана ГРЮТ: интерьер, блюда и события.',
@@ -82,7 +82,7 @@ export const translations = {
     bookingError: 'Не удалось отправить заявку. Попробуйте позже или позвоните нам.',
     bookingValidationError: 'Заполните все обязательные поля.',
     bookingPhoneError: 'Телефон должен быть в формате +7 и 10 цифр после него (например +79161234567).',
-    bookingNoApiAfterSubmit: 'Заявка с сайта пока не уходит на сервер. Позвоните нам и назовите дату, время и число гостей из формы — мы зафиксируем бронь.',
+    bookingNoApiAfterSubmit: 'Заявка с сайта пока не уходит на сервер. Позвоните нам и назовите дату, время и число гостей из формы мы зафиксируем бронь.',
     bookingFormTitle: 'Форма заявки',
     cocktailsOnePrice: 'Коктейли в ресторане Грют',
     cocktailsTitleLine1: 'Коктейли в ресторане Грют',
@@ -91,15 +91,15 @@ export const translations = {
     cocktailsPriceLabel: 'Одна цена: ',
     cocktailsPrice: '999₽',
     cocktailsHeroTitle: 'Коктейли ГРЮТ',
-    cocktailsHeroPriceIntro: 'Одна цена на любой коктейль — 999 рублей',
-    cocktailsHeroAria: 'Коктейли ГРЮТ. Одна цена на любой коктейль — 999 рублей',
+    cocktailsHeroPriceIntro: 'Одна цена на любой коктейль 999 рублей',
+    cocktailsHeroAria: 'Коктейли ГРЮТ. Одна цена на любой коктейль 999 рублей',
     aboutPageTitle: 'О нас',
     aboutPageSubtitle: 'Ресторан, собственная пивоварня и залы на юге Москвы',
     aboutPageIntroAria: 'Вводный текст о ресторане ГРЮТ',
     aboutIntroSidePhotoAlt:
       'Интерьер ресторана ГРЮТ: зал с мягкой мебелью, столом и художественной подсветкой',
     aboutIntroLead:
-      'ГРЮТ — уникальная площадка на юге Москвы, с изысканными блюдами, собственной пивоварней, просторными залами, уютными каминами и отделкой из натуральных материалов.\n\nНе важно, что вы планируете: провести вечер в одиночестве, устроить романтическое свидание или поужинать в семейном кругу: ГРЮТ поможет сделать ваш вечер незабываемым!',
+      'ГРЮТ уникальная площадка на юге Москвы, с изысканными блюдами, собственной пивоварней, просторными залами, уютными каминами и отделкой из натуральных материалов.\n\nНе важно, что вы планируете: провести вечер в одиночестве, устроить романтическое свидание или поужинать в семейном кругу: ГРЮТ поможет сделать ваш вечер незабываемым!',
     aboutGrutText: 'Название ресторана происходит от немецкого слова «Grut». Так в средние века называли предшествующий пиву напиток на основе полыни, тысячелистника, вереска, имбиря, тмина и других трав.',
     aboutWhyReturnTitle: 'Место, куда хочется вернуться',
     aboutWhyPhotosAlt: 'Фото ресторана ГРЮТ',
@@ -110,15 +110,18 @@ export const translations = {
     ],
     banquetsHeroTitle: 'Банкеты',
     banquetsHeroText:
-      'Торжества и деловые события до 90 гостей: меню, сервис и детали — под ваш формат и бюджет',
-    banquetsConvenienceTitle: 'Банкет в ГРЮТ — это удобно',
+      'Торжества и деловые события до 90 гостей: меню, сервис и детали под ваш формат и бюджет',
+    banquetsFactYearsLabel: 'лет опыта организации мероприятий',
+    banquetsFactBuffetLabel: 'мест при проведении фуршета в основном зале',
+    banquetsFactBanquetLabel: 'мест при организации банкета с рассадкой гостей',
+    banquetsConvenienceTitle: 'Банкет в ГРЮТ это удобно',
     banquetsConveniencePhotosAlt: 'Фото банкетов и сервиса в ресторане ГРЮТ',
     banquetsZonesTitle: 'Банкетные зоны',
     banquetsZonesAria: 'Банкетные зоны ресторана ГРЮТ',
     banquetsZoneTitle: 'Зона {n}',
     banquetsOrderTitle: 'Заказать банкет в ГРЮТ',
     banquetsOrderIntro:
-      'Организуйте мероприятие своей мечты в ГРЮТ — поможем подобрать зал, составить меню и продумать каждую деталь. Оставьте заявку, и мы свяжемся с вами, чтобы обсудить дату, количество гостей и ваши пожелания.',
+      'Организуйте мероприятие своей мечты в ГРЮТ поможем подобрать зал, составить меню и продумать каждую деталь. Оставьте заявку, и мы свяжемся с вами, чтобы обсудить дату, количество гостей и ваши пожелания.',
     banquetsOrderCta: 'ЗАКАЗАТЬ БАНКЕТ',
     galleryHeroTitle: 'Галерея',
     galleryHeroText: 'Интерьер, блюда и события ресторана ГРЮТ',
@@ -127,7 +130,7 @@ export const translations = {
     eventsPhotosAlt: 'Фото событий в ресторане ГРЮТ',
     eventsPagePhotosAria: 'Фотографии с событий ресторана ГРЮТ',
     loyaltyHeroTitle: 'Карта лояльности',
-    loyaltyHeroIntro: 'Бонусная карта ресторана ГРЮТ оформляется через сервис UDS.',
+    loyaltyHeroIntro: 'Бонусная карта ресторана ГРЮТ оформляется через сервис UDS',
     loyaltyBody:
       'Через UDS вы накапливаете баллы за визиты и участвуете в акциях. Чтобы получить карту лояльности, установите приложение UDS и перейдите по нашей пригласительной ссылке.',
     loyaltyUdsLinkLabel: 'Присоединиться в UDS',
@@ -145,7 +148,7 @@ export const translations = {
     ],
     loyaltyBirthdayTitle: 'Подарок на день рождения',
     loyaltyBirthdayBody:
-      'В день рождения доступен сертификат на 10 000 рублей — им можно оплатить до 10% счёта.',
+      'В день рождения доступен сертификат на 10 000 рублей им можно оплатить до 10% счёта.',
     loyaltyBirthdayAria: 'Подарок на день рождения для участников программы лояльности',
     galleryCategoryAll: 'Все',
     galleryCategoryInterior: 'Интерьер',
@@ -161,7 +164,7 @@ export const translations = {
     downloadMenu: 'Скачать меню',
     viewMenu: 'Смотреть меню',
     downloadMenuTitle: 'Выбор меню для скачивания',
-    downloadMenuPageIntro: 'Выберите нужное меню — PDF откроется в новом окне для просмотра.',
+    downloadMenuPageIntro: 'Выберите нужное меню PDF откроется в новом окне для просмотра',
     downloadMenuOptionsAria: 'Список меню для скачивания',
     downloadMenuBackToMenu: 'Вернуться к меню',
     downloadMenuAction: 'Открыть',
@@ -189,38 +192,38 @@ export const translations = {
 Если посетитель оставляет комментарий на сайте, мы собираем данные указанные в форме комментария, а также IP адрес посетителя и данные user-agent браузера с целью определения спама. Анонимизированная строка создаваемая из вашего адреса email («хеш») может предоставляться сервису Gravatar, чтобы определить используете ли вы его. Политика конфиденциальности Gravatar доступна здесь: https://automattic.com/privacy/ . После одобрения комментария ваше изображение профиля будет видимым публично в контексте вашего комментария.`,
     footerPersonalData: 'Политика обработки персональных данных',
     personalDataPageContent: `Общие положения
-Настоящая политика обработки персональных данных составлена в соответствии с требованиями Федерального закона от 27.07.2006. № 152-ФЗ «О персональных данных» и определяет порядок обработки персональных данных и меры по обеспечению безопасности персональных данных ООО «ГРЮТ» (далее – Оператор).
+Настоящая политика обработки персональных данных составлена в соответствии с требованиями Федерального закона от 27.07.2006. № 152-ФЗ «О персональных данных» и определяет порядок обработки персональных данных и меры по обеспечению безопасности персональных данных ООО «ГРЮТ» (далее Оператор).
 
 Оператор ставит своей важнейшей целью и условием осуществления своей деятельности соблюдение прав и свобод человека и гражданина при обработке его персональных данных, в том числе защиты прав на неприкосновенность частной жизни, личную и семейную тайну.
 
-Настоящая политика Оператора в отношении обработки персональных данных (далее – Политика) применяется ко всей информации, которую Оператор может получить от посетителях веб-сайта.
+Настоящая политика Оператора в отношении обработки персональных данных (далее Политика) применяется ко всей информации, которую Оператор может получить от посетителях веб-сайта.
 
 Основные понятия, используемые в Политике
-Автоматизированная обработка персональных данных – обработка персональных данных с помощью средств вычислительной техники;
+Автоматизированная обработка персональных данных обработка персональных данных с помощью средств вычислительной техники;
 
-Блокирование персональных данных – временное прекращение обработки персональных данных (за исключением случаев, если обработка необходима для уточнения персональных данных);
+Блокирование персональных данных временное прекращение обработки персональных данных (за исключением случаев, если обработка необходима для уточнения персональных данных);
 
-Веб-сайт – совокупность графических и информационных материалов, а также программ для ЭВМ и баз данных, обеспечивающих их доступность в сети интернет по сетевому адресу https://грют.москва;
+Веб-сайт совокупность графических и информационных материалов, а также программ для ЭВМ и баз данных, обеспечивающих их доступность в сети интернет по сетевому адресу https://грют.москва;
 
-Информационная система персональных данных — совокупность содержащихся в базах данных персональных данных, и обеспечивающих их обработку информационных технологий и технических средств;
+Информационная система персональных данных совокупность содержащихся в базах данных персональных данных, и обеспечивающих их обработку информационных технологий и технических средств;
 
-Обезличивание персональных данных — действия, в результате которых невозможно определить без использования дополнительной информации принадлежность персональных данных конкретному Пользователю или иному субъекту персональных данных;
+Обезличивание персональных данных действия, в результате которых невозможно определить без использования дополнительной информации принадлежность персональных данных конкретному Пользователю или иному субъекту персональных данных;
 
-Обработка персональных данных – любое действие (операция) или совокупность действий (операций), совершаемых с использованием средств автоматизации или без использования таких средств с персональными данными, включая сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу (распространение, предоставление, доступ), обезличивание, блокирование, удаление, уничтожение персональных данных;
+Обработка персональных данных любое действие (операция) или совокупность действий (операций), совершаемых с использованием средств автоматизации или без использования таких средств с персональными данными, включая сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу (распространение, предоставление, доступ), обезличивание, блокирование, удаление, уничтожение персональных данных;
 
-Оператор – государственный орган, муниципальный орган, юридическое или физическое лицо, самостоятельно или совместно с другими лицами организующие и (или) осуществляющие обработку персональных данных, а также определяющие цели обработки персональных данных, состав персональных данных, подлежащих обработке, действия (операции), совершаемые с персональными данными;
+Оператор государственный орган, муниципальный орган, юридическое или физическое лицо, самостоятельно или совместно с другими лицами организующие и (или) осуществляющие обработку персональных данных, а также определяющие цели обработки персональных данных, состав персональных данных, подлежащих обработке, действия (операции), совершаемые с персональными данными;
 
-Персональные данные – любая информация, относящаяся прямо или косвенно к определенному или определяемому Пользователю веб-сайта;
+Персональные данные любая информация, относящаяся прямо или косвенно к определенному или определяемому Пользователю веб-сайта;
 
-Пользователь – любой посетитель веб-сайта;
+Пользователь любой посетитель веб-сайта;
 
-Предоставление персональных данных – действия, направленные на раскрытие персональных данных определенному лицу или определенному кругу лиц;
+Предоставление персональных данных действия, направленные на раскрытие персональных данных определенному лицу или определенному кругу лиц;
 
-Распространение персональных данных – любые действия, направленные на раскрытие персональных данных неопределенному кругу лиц (передача персональных данных) или на ознакомление с персональными данными неограниченного круга лиц, в том числе обнародование персональных данных в средствах массовой информации, размещение в информационно-телекоммуникационных сетях или предоставление доступа к персональным данным каким-либо иным способом;
+Распространение персональных данных любые действия, направленные на раскрытие персональных данных неопределенному кругу лиц (передача персональных данных) или на ознакомление с персональными данными неограниченного круга лиц, в том числе обнародование персональных данных в средствах массовой информации, размещение в информационно-телекоммуникационных сетях или предоставление доступа к персональным данным каким-либо иным способом;
 
-Трансграничная передача персональных данных – передача персональных данных на территорию иностранного государства органу власти иностранного государства, иностранному физическому или иностранному юридическому лицу;
+Трансграничная передача персональных данных передача персональных данных на территорию иностранного государства органу власти иностранного государства, иностранному физическому или иностранному юридическому лицу;
 
-Уничтожение персональных данных – любые действия, в результате которых персональные данные уничтожаются безвозвратно с невозможностью дальнейшего восстановления содержания персональных данных в информационной системе персональных данных и (или) результате которых уничтожаются материальные носители персональных данных.
+Уничтожение персональных данных любые действия, в результате которых персональные данные уничтожаются безвозвратно с невозможностью дальнейшего восстановления содержания персональных данных в информационной системе персональных данных и (или) результате которых уничтожаются материальные носители персональных данных.
 
 Данные Пользователя, обрабатываемые Оператором
 Оператор может обрабатывать следующие персональные данные Пользователя:
@@ -232,7 +235,7 @@ export const translations = {
 Вышеперечисленные данные далее по тексту Политики объединены общим понятием Персональные данные.
 
 Цели обработки персональных данных
-Цель обработки персональных данных Пользователя — исполнение Оператором и/или его партнерами своих обязательств по продаже товаров и предоставления услуг, заказанных Пользователем, предоставление запрошенной Пользователем информации о заказанных им товарах и/или услугах.
+Цель обработки персональных данных Пользователя исполнение Оператором и/или его партнерами своих обязательств по продаже товаров и предоставления услуг, заказанных Пользователем, предоставление запрошенной Пользователем информации о заказанных им товарах и/или услугах.
 
 Также Оператор имеет право направлять Пользователю, на указанный пользователем адрес электронной почты, уведомления о новых продуктах и услугах, специальных предложениях и ограничениях, имеющихся у Оператора. Пользователь всегда может отказаться от получения информационных сообщений, воспользовавшись для этого соответствующей функцией (ссылкой), которая имеется во всех таких сообщениях.
 
@@ -280,21 +283,20 @@ export const translations = {
     scrollSectionsLeft: 'Прокрутить влево',
     scrollSectionsRight: 'Прокрутить вправо',
     sectionTitles: {
-      zacuski: 'Закуски',
-      zacuski_kompaniya: 'Закуски на компанию',
-      salaty: 'Салаты',
-      supy: 'Супы',
+      appetizers: 'Закуски',
+      'appetizers-party': 'Закуски на компанию',
+      salads: 'Салаты',
+      soups: 'Супы',
       grill: 'Приготовлено на гриле',
       pasta: 'Паста',
-      myaso_ptica: 'Мясо и птица',
-      ryba_moreprodukty: 'Рыба и морепродукты',
-      garniry: 'Гарниры',
-      sousy: 'Соусы',
-      deserty: 'Десерты',
-      k_pivu: 'Идеально к пиву',
-      hleb: 'Хлеб',
-      detskoe: 'Детское меню',
-      banket: 'Банкетное меню',
+      'meat-poultry': 'Мясо, птица и рыба',
+      sides: 'Гарниры',
+      sauces: 'Соусы',
+      desserts: 'Десерты',
+      'beer-snacks': 'Идеально к пиву',
+      bread: 'Хлеб',
+      kids: 'Детское меню',
+      banquet: 'Банкетное меню',
     },
   },
   en: {
@@ -305,16 +307,16 @@ export const translations = {
     pageTitleBanquets: 'Banquets at GRUT Restaurant',
     pageTitleGallery: 'GRUT Restaurant Gallery',
     pageTitleEvents: 'Events at GRUT Restaurant',
-    pageTitleLoyalty: 'Loyalty card — GRUT restaurant',
+    pageTitleLoyalty: 'Loyalty card GRUT restaurant',
     pageTitleCocktails: 'GRUT Cocktail Menu',
     pageTitleContacts: 'GRUT Restaurant Contacts',
     pageTitleBooking: 'Book a table at GRUT Restaurant',
-    pageTitlePrivacy: 'Privacy policy — GRUT Restaurant',
-    pageTitlePersonalData: 'Personal data processing policy — GRUT Restaurant',
+    pageTitlePrivacy: 'Privacy policy GRUT Restaurant',
+    pageTitlePersonalData: 'Personal data processing policy GRUT Restaurant',
     pageDescriptionHome: 'GRUT restaurant in south Moscow: menu, cocktails and banquets.',
     pageDescriptionAbout: 'About GRUT restaurant: atmosphere, service and kitchen philosophy.',
     pageDescriptionMenu: 'Main menu of GRUT restaurant: signature dishes and guest favorites',
-    pageTitleDownloadMenu: 'Download menu — GRUT',
+    pageTitleDownloadMenu: 'Download menu GRUT',
     pageDescriptionDownloadMenu: 'Download PDF files of GRUT main, cocktail and kids menus.',
     pageDescriptionBanquets: 'Banquets and private events at GRUT: formats, capacity and service.',
     pageDescriptionGallery: 'Gallery of GRUT restaurant: interior, dishes and events.',
@@ -380,7 +382,7 @@ export const translations = {
     bookingError: 'Could not send the request. Try again later or call us.',
     bookingValidationError: 'Please fill in all required fields.',
     bookingPhoneError: 'Phone must start with +7 followed by 10 digits (e.g. +79161234567).',
-    bookingNoApiAfterSubmit: 'Requests are not sent to the server yet. Please call us with the date, time and party size from the form — we will confirm your booking.',
+    bookingNoApiAfterSubmit: 'Requests are not sent to the server yet. Please call us with the date, time and party size from the form we will confirm your booking.',
     bookingFormTitle: 'Request form',
     cocktailsOnePrice: 'Cocktails at restaurant Grut',
     cocktailsTitleLine1: 'Cocktails at restaurant Grut',
@@ -389,8 +391,8 @@ export const translations = {
     cocktailsPriceLabel: 'One price: ',
     cocktailsPrice: '999₽',
     cocktailsHeroTitle: 'GRUT Cocktails',
-    cocktailsHeroPriceIntro: 'One price for any cocktail — 999₽',
-    cocktailsHeroAria: 'GRUT Cocktails. One price for any cocktail — 999₽',
+    cocktailsHeroPriceIntro: 'One price for any cocktail 999₽',
+    cocktailsHeroAria: 'GRUT Cocktails. One price for any cocktail 999₽',
     aboutPageTitle: 'About us',
     aboutPageSubtitle: 'Restaurant, brewery and halls in the south of Moscow',
     aboutPageIntroAria: 'Introduction to GRUT restaurant',
@@ -408,7 +410,10 @@ export const translations = {
     ],
     banquetsHeroTitle: 'Banquets',
     banquetsHeroText:
-      'Celebrations and business events for up to 90 guests — menu, service and details tailored to your format and budget.',
+      'Celebrations and business events for up to 90 guests menu, service and details tailored to your format and budget.',
+    banquetsFactYearsLabel: 'years of event organization experience',
+    banquetsFactBuffetLabel: 'seats for a buffet in the main hall',
+    banquetsFactBanquetLabel: 'seats for a seated banquet',
     banquetsConvenienceTitle: 'A banquet at GRUT is easy',
     banquetsConveniencePhotosAlt: 'Banquet and event photos at GRUT restaurant',
     banquetsZonesTitle: 'Banquet areas',
@@ -416,7 +421,7 @@ export const translations = {
     banquetsZoneTitle: 'Area {n}',
     banquetsOrderTitle: 'Order a banquet at GRUT',
     banquetsOrderIntro:
-      'Host the event you have been dreaming of at GRUT — we will help you choose the hall, plan the menu and take care of every detail. Submit a request and our team will contact you to discuss the date, guest count and your wishes.',
+      'Host the event you have been dreaming of at GRUT we will help you choose the hall, plan the menu and take care of every detail. Submit a request and our team will contact you to discuss the date, guest count and your wishes.',
     banquetsOrderCta: 'ORDER A BANQUET',
     galleryHeroTitle: 'Gallery',
     galleryHeroText: 'Interior, dishes and events at GRUT restaurant',
@@ -425,7 +430,7 @@ export const translations = {
     eventsPhotosAlt: 'Event photos at GRUT restaurant',
     eventsPagePhotosAria: 'Photos from events at GRUT restaurant',
     loyaltyHeroTitle: 'Loyalty card',
-    loyaltyHeroIntro: "GRUT restaurant's loyalty card is issued through UDS.",
+    loyaltyHeroIntro: "GRUT restaurant's loyalty card is issued through UDS",
     loyaltyBody:
       'With UDS you earn points on visits and can use promotions. To get your loyalty card, install the UDS app and open our invitation link.',
     loyaltyUdsLinkLabel: 'Join in UDS',
@@ -443,7 +448,7 @@ export const translations = {
     ],
     loyaltyBirthdayTitle: 'Birthday gift',
     loyaltyBirthdayBody:
-      'On your birthday you receive a ₽10,000 certificate — it covers up to 10% of your bill.',
+      'On your birthday you receive a ₽10,000 certificate it covers up to 10% of your bill.',
     loyaltyBirthdayAria: 'Birthday gift for loyalty program members',
     galleryCategoryAll: 'All',
     galleryCategoryInterior: 'Interior',
@@ -459,7 +464,7 @@ export const translations = {
     downloadMenu: 'Download menu',
     viewMenu: 'View menu',
     downloadMenuTitle: 'Choose menu to download',
-    downloadMenuPageIntro: 'Select the menu you need — the PDF will open in a new window for viewing.',
+    downloadMenuPageIntro: 'Select the menu you need the PDF will open in a new window for viewing',
     downloadMenuOptionsAria: 'Menus available for download',
     downloadMenuBackToMenu: 'Back to menu',
     downloadMenuAction: 'Open',
@@ -487,38 +492,38 @@ What personal data we collect and why
 When a visitor leaves a comment on the site, we collect the data shown in the comment form, as well as the visitor’s IP address and browser user-agent string to help with spam detection. An anonymized string created from your email address (“hash”) may be provided to the Gravatar service to see if you are using it. The Gravatar privacy policy is available here: https://automattic.com/privacy/. After your comment is approved, your profile picture will be visible to the public in the context of your comment.`,
     footerPersonalData: 'Personal data processing policy',
     personalDataPageContent: `General provisions
-This personal data processing policy is drawn up in accordance with the requirements of Federal Law No. 152-FZ of 27.07.2006 «On Personal Data» and defines the procedure for processing personal data and measures to ensure the security of personal data of GRUT LLC (hereinafter – the Operator).
+This personal data processing policy is drawn up in accordance with the requirements of Federal Law No. 152-FZ of 27.07.2006 «On Personal Data» and defines the procedure for processing personal data and measures to ensure the security of personal data of GRUT LLC (hereinafter the Operator).
 
 The Operator’s most important goal and condition for carrying out its activities is to respect the rights and freedoms of individuals when processing their personal data, including the protection of the right to privacy, personal and family secrets.
 
-This Operator’s policy regarding the processing of personal data (hereinafter – the Policy) applies to all information that the Operator may receive from visitors to the website.
+This Operator’s policy regarding the processing of personal data (hereinafter the Policy) applies to all information that the Operator may receive from visitors to the website.
 
 Key terms, definitions used in the Policy
-Automated processing of personal data – processing of personal data by means of computer technology;
+Automated processing of personal data processing of personal data by means of computer technology;
 
-Blocking of personal data – temporary suspension of the processing of personal data (except when processing is necessary for clarification of personal data);
+Blocking of personal data temporary suspension of the processing of personal data (except when processing is necessary for clarification of personal data);
 
-Website – a set of graphic and informational materials, as well as computer programs and databases that ensure their availability on the internet at the network address https://грют.москва;
+Website a set of graphic and informational materials, as well as computer programs and databases that ensure their availability on the internet at the network address https://грют.москва;
 
-Personal data information system – a set of personal data contained in databases and the information technologies and technical means that ensure their processing;
+Personal data information system a set of personal data contained in databases and the information technologies and technical means that ensure their processing;
 
-Depersonalization of personal data – actions as a result of which it is impossible to determine, without the use of additional information, the ownership of personal data to a specific User or other subject of personal data;
+Depersonalization of personal data actions as a result of which it is impossible to determine, without the use of additional information, the ownership of personal data to a specific User or other subject of personal data;
 
-Processing of personal data – any action (operation) or set of actions (operations) performed with or without the use of automation with personal data, including collection, recording, systematization, accumulation, storage, clarification (updating, modification), extraction, use, transfer (distribution, provision, access), depersonalization, blocking, deletion, destruction of personal data;
+Processing of personal data any action (operation) or set of actions (operations) performed with or without the use of automation with personal data, including collection, recording, systematization, accumulation, storage, clarification (updating, modification), extraction, use, transfer (distribution, provision, access), depersonalization, blocking, deletion, destruction of personal data;
 
-Operator – a state body, municipal body, legal or natural person that independently or jointly with other persons organizes and/or carries out the processing of personal data, as well as determines the purposes of processing personal data, the composition of personal data to be processed, and the actions (operations) performed with personal data;
+Operator a state body, municipal body, legal or natural person that independently or jointly with other persons organizes and/or carries out the processing of personal data, as well as determines the purposes of processing personal data, the composition of personal data to be processed, and the actions (operations) performed with personal data;
 
-Personal data – any information relating directly or indirectly to a specific or identifiable User of the website;
+Personal data any information relating directly or indirectly to a specific or identifiable User of the website;
 
-User – any visitor to the website;
+User any visitor to the website;
 
-Provision of personal data – actions aimed at disclosing personal data to a specific person or a specific group of persons;
+Provision of personal data actions aimed at disclosing personal data to a specific person or a specific group of persons;
 
-Distribution of personal data – any actions aimed at disclosing personal data to an indefinite number of persons (transfer of personal data) or at familiarizing an unlimited number of persons with personal data, including the disclosure of personal data in the mass media, placement in information and telecommunication networks or provision of access to personal data in any other way;
+Distribution of personal data any actions aimed at disclosing personal data to an indefinite number of persons (transfer of personal data) or at familiarizing an unlimited number of persons with personal data, including the disclosure of personal data in the mass media, placement in information and telecommunication networks or provision of access to personal data in any other way;
 
-Cross-border transfer of personal data – the transfer of personal data to the territory of a foreign state to a foreign state authority, a foreign individual or a foreign legal entity;
+Cross-border transfer of personal data the transfer of personal data to the territory of a foreign state to a foreign state authority, a foreign individual or a foreign legal entity;
 
-Destruction of personal data – any actions as a result of which personal data are destroyed irrevocably with the impossibility of further restoration of the content of personal data in the personal data information system and/or as a result of which the material carriers of personal data are destroyed.
+Destruction of personal data any actions as a result of which personal data are destroyed irrevocably with the impossibility of further restoration of the content of personal data in the personal data information system and/or as a result of which the material carriers of personal data are destroyed.
 
 User data processed by the Operator
 The Operator may process the following personal data of the User:
@@ -578,21 +583,20 @@ The current version of the Policy is freely available; a link to it is permanent
     scrollSectionsLeft: 'Scroll left',
     scrollSectionsRight: 'Scroll right',
     sectionTitles: {
-      zacuski: 'Starters',
-      zacuski_kompaniya: 'Sharing platters',
-      salaty: 'Salads',
-      supy: 'Soups',
+      appetizers: 'Starters',
+      'appetizers-party': 'Sharing platters',
+      salads: 'Salads',
+      soups: 'Soups',
       grill: 'From the grill',
       pasta: 'Pasta',
-      myaso_ptica: 'Meat & poultry',
-      ryba_moreprodukty: 'Fish & seafood',
-      garniry: 'Side dishes',
-      sousy: 'Sauces',
-      deserty: 'Desserts',
-      k_pivu: 'Beer snacks',
-      hleb: 'Bread',
-      detskoe: 'Kids menu',
-      banket: 'Banquet menu',
+      'meat-poultry': 'Meat, poultry & fish',
+      sides: 'Side dishes',
+      sauces: 'Sauces',
+      desserts: 'Desserts',
+      'beer-snacks': 'Beer snacks',
+      bread: 'Bread',
+      kids: 'Kids menu',
+      banquet: 'Banquet menu',
     },
   },
 }

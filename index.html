@@ -2,12 +2,7 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <script>
-      (function() {
-        var theme = localStorage.getItem('grut-menu-theme');
-        if (theme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
-      })();
-    </script>
+    <link rel="preload" as="image" href="/images/home-slideshow/bg-1.webp" fetchpriority="high" />
     <!-- Yandex.Metrika counter -->
     <script type="text/javascript">
       (function (m, e, t, r, i, k, a) {
@@ -30,7 +25,6 @@
       })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=108696022', 'ym')
       ym(108696022, 'init', {
         ssr: true,
-        webvisor: true,
         clickmap: true,
         ecommerce: 'dataLayer',
         referrer: document.referrer,
@@ -47,14 +41,39 @@
     <link rel="manifest" href="site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Noto+Sans:wght@400;600&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="description" content="Ресторан ГРЮТ на Домодедовской — меню, коктейльная карта, бронирование. Ресторан для праздника вашей мечты на юге Москвы." />
+    <meta name="description" content="Ресторан ГРЮТ на Домодедовской меню, коктейльная карта, бронирование. Ресторан для праздника вашей мечты на юге Москвы." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://грют.москва/" />
     <meta property="og:title" content="Ресторан ГРЮТ на Домодедовской" />
     <meta property="og:description" content="Меню ресторана ГРЮТ, коктейльная карта, бронирование стола. Юг Москвы." />
+    <meta property="og:image" content="https://грют.москва/images/home-slideshow/bg-1.webp" />
+    <meta property="og:image:alt" content="Ресторан ГРЮТ на Домодедовской" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ресторан ГРЮТ на Домодедовской" />
+    <meta name="twitter:description" content="Меню ресторана ГРЮТ, коктейльная карта, бронирование стола. Юг Москвы." />
+    <meta name="twitter:image" content="https://грют.москва/images/home-slideshow/bg-1.webp" />
     <title>Ресторан ГРЮТ на Домодедовской</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Ресторан ГРЮТ",
+        "url": "https://грют.москва/",
+        "image": "https://грют.москва/images/home-slideshow/bg-1.webp",
+        "telephone": "+7 916 707-02-10",
+        "email": "info@grut.moscow",
+        "servesCuisine": ["Европейская", "Кавказская"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ул. Шипиловская, 28A",
+          "addressLocality": "Москва",
+          "addressCountry": "RU"
+        },
+        "openingHours": "Mo-Su 12:00-00:00"
+      }
+    </script>
   </head>
   <body>
     <noscript>

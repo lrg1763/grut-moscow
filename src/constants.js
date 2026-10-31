@@ -7,26 +7,8 @@ export const DEFAULT_MENU = { sections: [], dishes: [] }
 /** Sections without dishes yet — show a placeholder instead of the dish grid. */
 export const COMING_SOON_SECTION_IDS = []
 
-/** Section id (from menu.json) → English URL hash slug. Used so browser URL shows English, e.g. #fish-seafood */
-export const SECTION_ID_TO_SLUG = {
-  zacuski: 'appetizers',
-  zacuski_kompaniya: 'appetizers-party',
-  salaty: 'salads',
-  supy: 'soups',
-  grill: 'grill',
-  pasta: 'pasta',
-  myaso_ptica: 'meat-poultry',
-  ryba_moreprodukty: 'fish-seafood',
-  garniry: 'sides',
-  sousy: 'sauces',
-  deserty: 'desserts',
-  k_pivu: 'beer-snacks',
-  hleb: 'bread',
-  detskoe: 'kids',
-  banket: 'banquet',
-}
-
-export const BANKET_SECTION_ID = 'banket'
+/** Section ids in menu.json are English and match URL hash slugs (e.g. 'meat-poultry'). */
+export const BANKET_SECTION_ID = 'banquet'
 
 export function isBanketMenuDish(dish) {
   return dish?.sectionId === BANKET_SECTION_ID
@@ -38,15 +20,16 @@ export function isBanketSoonPlaceholder(dish) {
 
 export function getDishImageSrc(dish) {
   if (isBanketMenuDish(dish)) {
-    return dish.image ? getAssetUrl(dish.image) : null
+    return dish?.image ? getAssetUrl(dish.image) : null
   }
-  return getAssetUrl(dish.image)
+  return getAssetUrl(dish?.image)
 }
 
-/** English slug → section id (for reading hash). */
-export const SECTION_SLUG_TO_ID = Object.fromEntries(
-  Object.entries(SECTION_ID_TO_SLUG).map(([id, slug]) => [slug, id])
-)
+/** Legacy URL hash slugs → current section id (for reading hash). */
+export const SECTION_SLUG_TO_ID = {
+  'fish-seafood': 'meat-poultry',
+  ryba_moreprodukty: 'meat-poultry',
+}
 
 /** Веб-чат / профиль MAX по умолчанию, если в `.env` не задана своя ссылка. */
 const MAX_SOCIAL_URL_FALLBACK = 'https://web.max.ru/227198815'
@@ -103,16 +86,16 @@ export function loadRestoplaceWidgetScript() {
 }
 
 /** Верх страницы «О нас»: фото интерьера справа от вводного текста (десктоп). */
-export const ABOUT_INTRO_SIDE_IMAGE = '/about/about-intro-interior.png'
+export const ABOUT_INTRO_SIDE_IMAGE = '/about/about-intro-interior.webp'
 
 /** «Место, куда хочется вернуться» on About — только фото, порядок по имени файла. */
 export const ABOUT_WHY_IMAGES = [
-  '/about/why/why-1.png',
-  '/about/why/why-2.png',
-  '/about/why/why-3.png',
-  '/about/why/why-4.png',
-  '/about/why/why-5.png',
-  '/about/why/why-6.png',
+  '/about/why/why-1.webp',
+  '/about/why/why-2.webp',
+  '/about/why/why-3.webp',
+  '/about/why/why-4.webp',
+  '/about/why/why-5.webp',
+  '/about/why/why-6.webp',
 ]
 
 /** «Наши залы» on About (order matches aboutHallPhotos). */
@@ -125,23 +108,23 @@ export const ABOUT_HALL_IMAGES_MOBILE = [
 ]
 
 /** Страница «События» — фото для ширины > 768px. */
-export const EVENTS_PAGE_IMAGES = ['/events/event-1.png', '/events/event-2.png', '/events/event-3.png']
+export const EVENTS_PAGE_IMAGES = ['/events/event-1.webp', '/events/event-2.webp', '/events/event-3.webp']
 
 /** Страница «События» — три карточки-макета только для мобилки (≤768px). Порядок: 1/3, 2/3, 3/3. */
 export const EVENTS_PAGE_IMAGES_MOBILE = [
-  '/events/event-mobile-1.png',
-  '/events/event-mobile-2.png',
-  '/events/event-mobile-3.png',
+  '/events/event-mobile-1.webp',
+  '/events/event-mobile-2.webp',
+  '/events/event-mobile-3.webp',
 ]
 
 /** «Банкет в GRUT — это удобно» (sorted filenames from Desktop/Банкеты). */
 export const BANQUETS_CONVENIENCE_IMAGES = [
-  '/banquets/convenience/convenience-1.png',
-  '/banquets/convenience/convenience-2.png',
-  '/banquets/convenience/convenience-3.png',
-  '/banquets/convenience/convenience-4.png',
-  '/banquets/convenience/convenience-5.png',
-  '/banquets/convenience/convenience-6.png',
+  '/banquets/convenience/convenience-1.webp',
+  '/banquets/convenience/convenience-2.webp',
+  '/banquets/convenience/convenience-3.webp',
+  '/banquets/convenience/convenience-4.webp',
+  '/banquets/convenience/convenience-5.webp',
+  '/banquets/convenience/convenience-6.webp',
 ]
 
 /** Банкетные зоны на странице «Банкеты» — до 3 фото на зону. */

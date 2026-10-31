@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'Circle Rounded';
-  src: url('/fonts/CirceRounded-Regular.ttf') format('truetype');
+  src: url('/fonts/CirceRounded-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: 'Opinion Pro Condensed';
-  src: url('/fonts/OpinionProCondensed-Regular.otf') format('opentype');
+  src: url('/fonts/OpinionProCondensed-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
   font-family: 'Opinion Pro Condensed';
-  src: url('/fonts/OpinionProCondensed-Medium.otf') format('opentype');
+  src: url('/fonts/OpinionProCondensed-Medium.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -24,7 +24,7 @@
 
 @font-face {
   font-family: 'Opinion Pro Condensed';
-  src: url('/fonts/OpinionProCondensed-SemiBold.otf') format('opentype');
+  src: url('/fonts/OpinionProCondensed-SemiBold.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -33,7 +33,7 @@
 /* Хедер: локальный Open Sans Semibold (как на старом сайте) */
 @font-face {
   font-family: 'Open Sans Header';
-  src: url('/fonts/opensans-semibold.ttf') format('truetype');
+  src: url('/fonts/opensans-semibold.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -42,7 +42,7 @@
 /* Страница меню: кнопка скачать PDF */
 @font-face {
   font-family: 'Qwertu';
-  src: url('/fonts/qwertu.otf') format('opentype');
+  src: url('/fonts/qwertu.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -51,7 +51,7 @@
 /* Главная: надпись ГРЮТ */
 @font-face {
   font-family: 'Default Normal';
-  src: url('/fonts/Default-Normal.otf') format('opentype');
+  src: url('/fonts/Default-Normal.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -62,7 +62,9 @@
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
+  /* clip не создаёт scroll-контейнер, поэтому не ломает position: sticky у шапки */
   overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Общая колонка контента как на странице меню */
@@ -205,4 +207,47 @@
 .placeholder-page__text {
   color: var(--color-text-muted);
   font-size: clamp(0.9rem, 2.5vw, 1rem);
+}
+
+/* Фолбэк Suspense для ленивых маршрутов — скелетон */
+.page-loader {
+  min-height: 40vh;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem max(var(--page-margin-x), env(safe-area-inset-right, 0px)) 2rem max(var(--page-margin-x), env(safe-area-inset-left, 0px));
+  box-sizing: border-box;
+}
+.page-loader__bar {
+  height: 1rem;
+  border-radius: 999px;
+  background: var(--color-hover-bg);
+  animation: page-loader-pulse 1.1s ease-in-out infinite;
+}
+.page-loader__bar--title {
+  width: 45%;
+  height: 1.75rem;
+}
+.page-loader__bar--wide {
+  width: 100%;
+}
+.page-loader__bar--medium {
+  width: 65%;
+}
+@keyframes page-loader-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Единая видимость фокуса при клавиатурной навигации */
+:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
 }

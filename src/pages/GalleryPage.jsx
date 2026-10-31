@@ -5,6 +5,7 @@ import PageSection from '../components/PageSection'
 import { getAssetUrl } from '../constants'
 
 const GALLERY_COUNT = 62
+const EAGER_COUNT = 6
 
 const GALLERY_ITEMS = Array.from({ length: GALLERY_COUNT }, (_, index) => ({
   src: `/gallery/${index + 1}.webp`,
@@ -21,7 +22,7 @@ export default function GalleryPage() {
   const markImageLoaded = useCallback((index) => {
     if (loadedIndicesRef.current.has(index)) return
     loadedIndicesRef.current.add(index)
-    if (loadedIndicesRef.current.size >= GALLERY_COUNT) {
+    if (loadedIndicesRef.current.size >= EAGER_COUNT) {
       setIsGalleryLoading(false)
     }
   }, [])
@@ -83,7 +84,7 @@ export default function GalleryPage() {
                       ref={bindGalleryImage(item.index)}
                       src={getAssetUrl(item.src)}
                       alt={t.galleryImageAlt}
-                      loading="eager"
+                      loading={item.index < EAGER_COUNT ? 'eager' : 'lazy'}
                       decoding="async"
                       className="gallery-page__image"
                       onLoad={() => markImageLoaded(item.index)}

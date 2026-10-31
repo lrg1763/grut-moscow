@@ -1,4 +1,4 @@
-import { LEGAL_ROUTE_ENTRIES, ROUTE_ENTRIES, UTILITY_ROUTE_ENTRIES } from '../routeDefinitions'
+import { LEGAL_ROUTE_ENTRIES, ROUTE_ENTRIES, UTILITY_ROUTE_ENTRIES } from '../routeRegistry'
 
 function metaByPathFromEntries(entries) {
   return Object.fromEntries(entries.map((e) => [e.path, e.meta]))

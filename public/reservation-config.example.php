@@ -31,5 +31,5 @@ return [
     'smtp_port' => 465,
     'smtp_secure' => true,
     'smtp_user' => 'osavchuk.maks@bk.ru',
-    'smtp_pass' => '2CFArLdzoEAozoXXFa6m',
+    'smtp_pass' => 'ЗАМЕНИТЕ_НА_ВАШ_ПАРОЛЬ',
 ];

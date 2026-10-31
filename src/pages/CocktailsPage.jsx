@@ -6,7 +6,7 @@ import { PLACEHOLDER_IMAGE } from '../constants'
 import CocktailsCompositionModal from '../components/CocktailsCompositionModal'
 import PageSection from '../components/PageSection'
 import PriceWithRuble from '../components/PriceWithRuble'
-import { formatCocktailVolume, parseComposition } from '../utils/cocktailComposition'
+import { formatCocktailVolume } from '../utils/cocktailComposition'
 
 const baseUrl = typeof import.meta.env?.BASE_URL === 'string' ? import.meta.env.BASE_URL : '/'
 
@@ -29,9 +29,7 @@ export default function CocktailsPage() {
           <div className="cocktails-page__photos-box">
             <ul className="cocktails-grid" aria-label={t.cocktailsOnePrice}>
               {COCKTAILS.map((cocktail) => {
-                const composition = getComposition(cocktail)
-                const { totalMl } = parseComposition(composition)
-                const volumeMl = cocktail.volumeMl ?? totalMl
+                const volumeMl = cocktail.volumeMl
                 const volumeLabel = formatCocktailVolume(volumeMl, lang)
                 const name = getName(cocktail)
 
@@ -41,7 +39,7 @@ export default function CocktailsPage() {
                       type="button"
                       className="cocktails-grid__image-wrap"
                       onClick={() => setCompositionModal(cocktail)}
-                      aria-label={`${name} — ${t.composition}`}
+                      aria-label={`${name} ${t.composition}`}
                     >
                       <img
                         src={`${baseUrl}cocktail-images/${cocktail.id}.webp`}

@@ -1,7 +1,7 @@
 import { BrowserRouter } from 'react-router-dom'
 import { LangProvider } from './context/LangContext'
 import { useLang } from './hooks/useLang'
-import AppRoutes from './routes'
+import AppRoutes from './AppRoutes'
 import './App.css'
 
 export default function App() {

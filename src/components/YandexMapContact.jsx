@@ -76,7 +76,7 @@ export function YandexMapBlock({ mapLang }) {
             const markerEl = document.createElement('div')
             markerEl.textContent = MARKER_LABEL
             markerEl.style.cssText =
-              'padding: 6px 10px; background: #1a1a1a; color: #fff; font-size: 12px; line-height: 1.3; border-radius: 10px; white-space: nowrap; max-width: 220px; overflow: hidden; text-overflow: ellipsis;'
+              'padding: 6px 10px; background: var(--color-map-marker-bg); color: var(--color-map-marker-text); font-size: 12px; line-height: 1.3; border-radius: 10px; white-space: nowrap; max-width: 220px; overflow: hidden; text-overflow: ellipsis;'
             const marker = new YMapMarker({ coordinates: [HOTEL_MILAN_LNG, HOTEL_MILAN_LAT] }, markerEl)
             map.addChild(marker)
           } catch (err) {
@@ -126,20 +126,9 @@ export function YandexMapBlock({ mapLang }) {
 
       let scriptEl = document.getElementById(scriptId)
 
-      const scriptLangAttr = scriptEl?.dataset?.mapLang
-      const effectiveScriptLang = scriptLangAttr || 'ru_RU'
-      if (scriptEl && effectiveScriptLang !== mapLang) {
-        scriptEl.remove()
-        try {
-          delete window.ymaps3
-        } catch {
-          window.ymaps3 = undefined
-        }
-        scriptEl = null
-      } else if (scriptEl && !scriptLangAttr) {
-        scriptEl.dataset.mapLang = effectiveScriptLang
-      }
-
+      // Скрипт API загружаем один раз: повторная загрузка с другим lang ломает
+      // уже инициализированный window.ymaps3, и при переключении языка карта
+      // остаётся пустой. Язык карты определяется языком первой загрузки скрипта.
       if (!scriptEl) {
         const script = document.createElement('script')
         script.id = scriptId

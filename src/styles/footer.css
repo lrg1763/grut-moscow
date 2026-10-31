@@ -45,9 +45,9 @@
   }
 }
 
-/* Footer — текст шрифтом Martian Mono */
+/* Footer */
 .footer {
-  font-family: 'Martian Mono', monospace;
+  font-family: var(--font-open-sans);
 }
 
 .footer__inner {
@@ -71,9 +71,9 @@
 }
 
 .footer__logo-text {
-  font-family: 'Martian Mono', monospace;
+  font-family: var(--font-header);
   font-size: 1.65rem;
-  font-weight: 700;
+  font-weight: 600;
   color: #fff;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -283,7 +283,7 @@
 }
 
 .home-page__subline {
-  font-family: 'Manrope', sans-serif;
+  font-family: var(--font-open-sans);
   font-size: clamp(0.9rem, 2.5vw, 1.1rem);
   color: rgba(255, 255, 255, 0.9);
   margin: 0;
@@ -323,13 +323,13 @@
   white-space: nowrap;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: #0a0a0a;
-  background: #fff;
+  color: var(--color-btn-text);
+  background: var(--color-btn-bg);
 }
 
 .home-page__btn--primary:hover,
 .home-page__btn--secondary:hover {
-  background: #e8e8e8;
-  color: #0a0a0a;
+  background: var(--color-btn-hover-bg);
+  color: var(--color-btn-text);
   transform: translateY(-2px);
 }

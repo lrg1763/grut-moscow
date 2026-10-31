@@ -1,8 +1,9 @@
 import { useState, useEffect, useLayoutEffect, useRef } from 'react'
+import { createPortal } from 'react-dom'
 import { NavLink, useLocation } from 'react-router-dom'
 import { useLangContext } from '../context/LangContext'
 import { SUPPORTED_LANGS } from '../constants'
-import { NAV_ROUTES } from '../routeDefinitions'
+import { NAV_ROUTES } from '../routeRegistry'
 import { langLabels, translations } from '../i18n'
 import { normalizePathname } from '../utils/path'
 import { IconBurger, IconClose, IconChevronDown } from './HeaderIcons'
@@ -13,13 +14,9 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [menuDropdownOpen, setMenuDropdownOpen] = useState(false)
   const [menuDropdownPosition, setMenuDropdownPosition] = useState({ top: 0, left: 0 })
-  const [langModalOpen, setLangModalOpen] = useState(false)
-  const [langModalPosition, setLangModalPosition] = useState({ top: 0, left: 0 })
   const [mobileMenuPickerOpen, setMobileMenuPickerOpen] = useState(false)
   const desktopMenuTriggerRef = useRef(null)
   const mobileMenuPickerTriggerRef = useRef(null)
-  const desktopLangTriggerRef = useRef(null)
-  const mobileLangTriggerRef = useRef(null)
   const t = translations[lang]
   const base = import.meta.env.BASE_URL
   const headerLogoSrc = `${base}images/logo.svg`
@@ -38,57 +35,21 @@ export default function Header() {
   }
 
   const openMenuDropdown = () => {
-    setLangModalOpen(false)
     setMobileMenuPickerOpen(false)
     setMenuDropdownOpen(true)
   }
-  const openLangModal = () => {
-    setMenuDropdownOpen(false)
-    setMobileMenuPickerOpen(false)
-    setLangModalOpen(true)
-  }
 
   const toggleMobileMenuPicker = () => {
-    setLangModalOpen(false)
     setMenuDropdownOpen(false)
     setMobileMenuPickerOpen((open) => !open)
   }
-  const closeLangModal = () => setLangModalOpen(false)
-  const chooseLang = (l) => {
-    setLang(l)
-    setLangModalOpen(false)
-  }
 
-  useLayoutEffect(() => {
-    if (!langModalOpen) return
-    const trigger = menuOpen ? mobileLangTriggerRef.current : desktopLangTriggerRef.current
-    if (!trigger) return
-    const rect = trigger.getBoundingClientRect()
-    const gap = 6
-    const panelWidth = 120
-    const panelHeightEstimate = 90
-    const margin = 8
-    let left
-    if (menuOpen) {
-      left = rect.left + rect.width / 2 - panelWidth / 2
-      left = Math.max(margin, Math.min(left, window.innerWidth - panelWidth - margin))
-    } else {
-      const panelMinLeft = margin
-      const panelMaxLeft = window.innerWidth - panelWidth - margin
-      left = rect.left
-      if (left < panelMinLeft) left = panelMinLeft
-      if (left > panelMaxLeft) left = panelMaxLeft
-    }
-    const spaceBelow = window.innerHeight - rect.bottom - gap
-    const openAbove = spaceBelow < panelHeightEstimate && rect.top > panelHeightEstimate + gap
-    const top = openAbove ? rect.top - panelHeightEstimate - gap : rect.bottom + gap
-    setLangModalPosition({ top, left })
-  }, [langModalOpen, menuOpen])
+  const otherLang = SUPPORTED_LANGS.find((l) => l !== lang) ?? 'en'
+  const toggleLang = () => setLang(otherLang)
 
   useEffect(() => {
     setMenuOpen(false)
     setMenuDropdownOpen(false)
-    setLangModalOpen(false)
     setMobileMenuPickerOpen(false)
   }, [location.pathname])
 
@@ -97,12 +58,16 @@ export default function Header() {
   }, [menuOpen])
 
   useEffect(() => {
-    const open = menuOpen || langModalOpen || menuPickerOpen
+    const open = menuOpen || menuPickerOpen
+    const prevBodyOverflow = document.body.style.overflow
+    const prevHtmlOverflow = document.documentElement.style.overflow
     document.body.style.overflow = open ? 'hidden' : ''
+    document.documentElement.style.overflow = open ? 'hidden' : ''
     return () => {
-      document.body.style.overflow = ''
+      document.body.style.overflow = prevBodyOverflow
+      document.documentElement.style.overflow = prevHtmlOverflow
     }
-  }, [menuOpen, langModalOpen, menuPickerOpen])
+  }, [menuOpen, menuPickerOpen])
 
   useLayoutEffect(() => {
     if (!menuPickerOpen) return
@@ -215,17 +180,12 @@ export default function Header() {
           </nav>
           <nav className="lang-switcher header__nav-lang" aria-label="Выбор языка">
             <button
-              ref={desktopLangTriggerRef}
               type="button"
               className="lang-switcher__trigger"
-              onClick={openLangModal}
+              onClick={toggleLang}
               aria-label={t.langSectionTitle}
-              aria-expanded={langModalOpen}
             >
-              <span className="lang-switcher__trigger-label">{langLabels[lang]}</span>
-              <span className={`lang-switcher__arrow ${langModalOpen ? 'lang-switcher__arrow--open' : ''}`}>
-                <IconChevronDown />
-              </span>
+              <span className="lang-switcher__trigger-label">{langLabels[otherLang]}</span>
             </button>
           </nav>
         </div>
@@ -243,11 +203,12 @@ export default function Header() {
           </button>
         </div>
       </div>
-      <div
-        className={`header__menu-overlay ${menuOpen ? 'header__menu-overlay--open' : ''}`}
-        aria-hidden={!menuOpen}
-        onClick={() => setMenuOpen(false)}
-      >
+      {createPortal(
+        <div
+          className={`header__menu-overlay ${menuOpen ? 'header__menu-overlay--open' : ''}`}
+          aria-hidden={!menuOpen}
+          onClick={() => setMenuOpen(false)}
+        >
         <nav
           className="header__menu"
           aria-label="Основная навигация"
@@ -269,27 +230,25 @@ export default function Header() {
           </div>
           <div className="header__menu-controls">
             <button
-              ref={mobileLangTriggerRef}
               type="button"
               className="lang-switcher__trigger header__menu-lang-trigger"
-              onClick={openLangModal}
+              onClick={toggleLang}
               aria-label={t.langSectionTitle}
-              aria-expanded={langModalOpen}
             >
-              <span className="lang-switcher__trigger-label">{langLabels[lang]}</span>
-              <span className={`lang-switcher__arrow ${langModalOpen ? 'lang-switcher__arrow--open' : ''}`}>
-                <IconChevronDown />
-              </span>
+              <span className="lang-switcher__trigger-label">{langLabels[otherLang]}</span>
             </button>
           </div>
         </nav>
-      </div>
+        </div>,
+        document.body,
+      )}
 
-      <div
-        className={`header-menu-modal-overlay ${menuPickerOpen ? 'header-menu-modal-overlay--open' : ''}`}
-        aria-hidden={!menuPickerOpen}
-        onClick={closeMenuPicker}
-      >
+      {createPortal(
+        <div
+          className={`header-menu-modal-overlay ${menuPickerOpen ? 'header-menu-modal-overlay--open' : ''}`}
+          aria-hidden={!menuPickerOpen}
+          onClick={closeMenuPicker}
+        >
         <div
           className={`header-menu-modal ${mobileMenuPickerOpen ? 'header-menu-modal--mobile' : ''}`}
           role="dialog"
@@ -336,41 +295,10 @@ export default function Header() {
             </NavLink>
           </div>
         </div>
-      </div>
+        </div>,
+        document.body,
+      )}
 
-      {/* Модальное окно выбора языка */}
-      <div
-        className={`lang-modal-overlay ${langModalOpen ? 'lang-modal-overlay--open' : ''}`}
-        aria-hidden={!langModalOpen}
-        onClick={closeLangModal}
-      >
-        <div
-          className="lang-modal"
-          role="dialog"
-          aria-label={t.langSectionTitle}
-          aria-modal="true"
-          style={{
-            top: langModalPosition.top,
-            left: langModalPosition.left,
-          }}
-          onClick={(e) => e.stopPropagation()}
-        >
-          <div className="lang-modal__options">
-            {SUPPORTED_LANGS.map((l) => (
-              <button
-                key={l}
-                type="button"
-                className={`lang-modal__option ${lang === l ? 'lang-modal__option--active' : ''}`}
-                onClick={() => chooseLang(l)}
-                aria-label={langLabels[l]}
-                aria-current={lang === l ? 'true' : undefined}
-              >
-                {langLabels[l]}
-              </button>
-            ))}
-          </div>
-        </div>
-      </div>
     </header>
   )
 }

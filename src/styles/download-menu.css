@@ -1,6 +1,6 @@
 .download-menu-page {
   padding: 1.25rem 0 2.25rem;
-  font-family: 'Circle Rounded', sans-serif;
+  font-family: var(--font-open-sans);
 }
 
 .download-menu-page__content {
@@ -51,17 +51,15 @@
   padding: 1rem 1.05rem;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-ui);
-  background: linear-gradient(145deg, #111 0%, #0a0a0a 58%, #080808 100%);
+  background: var(--color-bg-card);
   color: inherit;
   text-decoration: none;
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
-  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
 .download-menu-page__card-link:hover {
   border-color: rgba(255, 255, 255, 0.22);
   transform: translateY(-2px);
-  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.34);
 }
 
 .download-menu-page__index {
@@ -127,11 +125,10 @@
 }
 
 .download-menu-page__card-action-label {
-  font-family: var(--font-open-sans);
+  font-family: var(--font-heading-display);
   font-size: 0.68rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: rgba(255, 255, 255, 0.55);
   transition: color 0.2s ease;
 }

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useLangContext } from '../context/LangContext'
 import { translations } from '../i18n'
-import { LEGAL_ROUTE_ENTRIES } from '../routeDefinitions'
+import { LEGAL_ROUTE_ENTRIES } from '../routeRegistry'
 
 export default function Footer() {
   const { lang } = useLangContext()

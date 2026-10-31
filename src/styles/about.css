@@ -29,12 +29,14 @@
   font-size: clamp(1.3rem, 2.6vw, 1.8rem);
   font-weight: 400;
   line-height: 1.2;
+  text-transform: uppercase;
   color: var(--color-text);
 }
 
 .page-section__intro {
+  font-family: var(--font-open-sans);
   color: var(--color-text-muted);
-  font-size: clamp(0.95rem, 2vw, 1.05rem);
+  font-size: clamp(0.85rem, 1.8vw, 0.95rem);
   max-width: 72ch;
 }
 

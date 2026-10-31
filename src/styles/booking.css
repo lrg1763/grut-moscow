@@ -4,10 +4,6 @@
   font-weight: 400;
 }
 
-.booking-page .page-section__title {
-  font-family: var(--font-open-sans);
-}
-
 .booking-page .booking-page__section--hero .page-section__title,
 .booking-page .booking-page__section--form .page-section__title {
   font-family: var(--font-heading-display);
@@ -16,8 +12,6 @@
 }
 
 .booking-page .page-section__intro {
-  font-family: var(--font-open-sans);
-  font-size: clamp(0.88rem, 1.85vw, 0.97rem);
   max-width: none;
   color: #fff;
 }
@@ -78,8 +72,8 @@
 
   .booking-page__widget-frame {
     max-width: 100%;
-    min-height: 680px;
-    height: clamp(680px, 80dvh, 860px);
+    min-height: 900px;
+    height: 900px;
   }
 }
 

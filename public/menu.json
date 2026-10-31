@@ -1,19 +1,19 @@
 {
   "sections": [
     {
-      "id": "zacuski",
+      "id": "appetizers",
       "title": "Закуски"
     },
     {
-      "id": "zacuski_kompaniya",
+      "id": "appetizers-party",
       "title": "Закуски на компанию"
     },
     {
-      "id": "salaty",
+      "id": "salads",
       "title": "Салаты"
     },
     {
-      "id": "supy",
+      "id": "soups",
       "title": "Супы"
     },
     {
@@ -25,39 +25,35 @@
       "title": "Паста"
     },
     {
-      "id": "myaso_ptica",
-      "title": "Мясо и птица"
+      "id": "meat-poultry",
+      "title": "Мясо, птица и рыба"
     },
     {
-      "id": "ryba_moreprodukty",
-      "title": "Рыба и морепродукты"
-    },
-    {
-      "id": "garniry",
+      "id": "sides",
       "title": "Гарниры"
     },
     {
-      "id": "sousy",
+      "id": "sauces",
       "title": "Соусы"
     },
     {
-      "id": "deserty",
+      "id": "desserts",
       "title": "Десерты"
     },
     {
-      "id": "k_pivu",
+      "id": "beer-snacks",
       "title": "Идеально к пиву"
     },
     {
-      "id": "hleb",
+      "id": "bread",
       "title": "Хлеб"
     },
     {
-      "id": "detskoe",
+      "id": "kids",
       "title": "Детское меню"
     },
     {
-      "id": "banket",
+      "id": "banquet",
       "title": "Банкетное меню"
     }
   ],
@@ -199,84 +195,83 @@
       "weight": "800"
     },
     {
-      "sectionId": "garniry",
+      "sectionId": "sides",
       "name": "Seasonal vegetables",
-      "image": "/menu-assets/garniry/seasonal-vegetables-grill.webp",
+      "image": "/menu-assets/sides/seasonal-vegetables-grill.webp",
       "description": "",
       "price": "590 ₽",
       "weight": "200"
     },
     {
-      "sectionId": "garniry",
+      "sectionId": "sides",
       "name": "Baby potatoes",
-      "image": "/menu-assets/garniry/baby-potatoes.webp",
+      "image": "/menu-assets/sides/baby-potatoes.webp",
       "description": "",
       "price": "350 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "garniry",
+      "sectionId": "sides",
       "name": "Potato wedges",
-      "image": "/menu-assets/garniry/potato-wedges.webp",
+      "image": "/menu-assets/sides/potato-wedges.webp",
       "description": "",
       "price": "350 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "garniry",
+      "sectionId": "sides",
       "name": "Cauliflower",
-      "image": "/menu-assets/garniry/cauliflower.webp",
+      "image": "/menu-assets/sides/cauliflower.webp",
       "description": "",
       "price": "290 ₽",
       "weight": "160"
     },
     {
-      "sectionId": "garniry",
+      "sectionId": "sides",
       "name": "Fried potatoes with mushrooms and onions",
-      "image": "/menu-assets/garniry/potato-mushrooms.webp",
+      "image": "/menu-assets/sides/potato-mushrooms.webp",
       "description": "",
       "price": "450 ₽",
       "weight": "270"
     },
     {
-      "sectionId": "garniry",
+      "sectionId": "sides",
       "name": "Mashed potatoes",
-      "image": "/menu-assets/garniry/mashed-potato.webp",
+      "image": "/menu-assets/sides/mashed-potato.webp",
       "description": "",
       "price": "250 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "garniry",
+      "sectionId": "sides",
       "name": "Mashed potatoes with spinach",
-      "image": "/menu-assets/garniry/mashed-potato-spinach.webp",
+      "image": "/menu-assets/sides/mashed-potato-spinach.webp",
       "description": "",
       "price": "300 ₽",
       "weight": "160"
     },
     {
-      "sectionId": "garniry",
+      "sectionId": "sides",
       "name": "French fries",
-      "image": "/menu-assets/garniry/fries.webp",
+      "image": "/menu-assets/sides/fries.webp",
       "description": "",
       "price": "299 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "garniry",
+      "sectionId": "sides",
       "name": "Quinoa",
-      "image": "/menu-assets/garniry/quinoa.webp",
+      "image": "/menu-assets/sides/quinoa.webp",
       "description": "",
-      "price": "250 ₽",
+      "price": "350 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "garniry",
+      "sectionId": "sides",
       "name": "Boiled rice",
-      "image": "/menu-assets/garniry/rice.png",
+      "image": "/menu-assets/sides/rice.webp",
       "description": "",
-      "price": "250 ₽",
-      "weight": "150"
+      "price": "250 ₽"
     },
     {
       "sectionId": "grill",
@@ -304,741 +299,696 @@
     },
     {
       "sectionId": "pasta",
-      "name": "Tagliatelle carbonara",
+      "name": "Tagliatelle with chicken, mushrooms and pesto sauce",
+      "image": "/menu-assets/pasta/tagliatelle-chicken-pesto.webp",
+      "description": "",
+      "price": "850 ₽",
+      "weight": "350"
+    },
+    {
+      "sectionId": "pasta",
+      "name": "Tagliatelle carbonara with beef bacon",
       "image": "/menu-assets/pasta/carbonara.webp",
       "description": "",
       "price": "870 ₽",
       "weight": "270"
     },
     {
-      "sectionId": "myaso_ptica",
+      "sectionId": "meat-poultry",
       "name": "Pozharsky cutlet with mashed potatoes and spinach",
-      "image": "/menu-assets/myaso_ptica/pozhersky-cutlet.webp",
+      "image": "/menu-assets/meat-poultry/pozhersky-cutlet.webp",
       "description": "",
       "price": "880 ₽",
       "weight": "300"
     },
     {
-      "sectionId": "myaso_ptica",
+      "sectionId": "meat-poultry",
       "name": "Chicken Kiev with potato pie",
-      "image": "/menu-assets/myaso_ptica/chicken-kiev.webp",
+      "image": "/menu-assets/meat-poultry/chicken-kiev.webp",
       "description": "",
       "price": "990 ₽",
       "weight": "270"
     },
     {
-      "sectionId": "myaso_ptica",
+      "sectionId": "meat-poultry",
       "name": "Beef stroganoff with mashed potatoes",
-      "image": "/menu-assets/myaso_ptica/beef-stroganoff.webp",
+      "image": "/menu-assets/meat-poultry/beef-stroganoff.webp",
       "description": "",
       "price": "1300 ₽",
       "weight": "350"
     },
     {
-      "sectionId": "myaso_ptica",
+      "sectionId": "meat-poultry",
+      "name": "Lamb schnitzel with tomatoes and eggplant in sweet and sour sauce",
+      "image": "/menu-assets/meat-poultry/lamb-schnitzel.webp",
+      "description": "",
+      "price": "1200 ₽",
+      "weight": "350"
+    },
+    {
+      "sectionId": "meat-poultry",
       "name": "Veal cheeks in red wine sauce with choice of side",
-      "image": "/menu-assets/myaso_ptica/veal-cheeks.webp",
+      "image": "/menu-assets/meat-poultry/veal-cheeks.webp",
       "description": "Mashed potatoes / baby potatoes / potato wedges",
       "price": "1650 ₽",
       "weight": "350"
     },
+
     {
-      "sectionId": "myaso_ptica",
-      "name": "Lamb schnitzel with tomatoes and eggplant in sweet and sour sauce",
-      "image": "/menu-assets/myaso_ptica/lamb-schnitzel.webp",
-      "description": "",
-      "price": "1200 ₽",
-      "weight": "350"
-    },
-    {
-      "sectionId": "ryba_moreprodukty",
-      "name": "Pike and zander cutlets with mashed potatoes and dill sauce",
-      "image": "/menu-assets/ryba_moreprodukty/pike-perch-cutlets.webp",
-      "description": "",
-      "price": "1200 ₽",
-      "weight": "330"
-    },
-    {
-      "sectionId": "ryba_moreprodukty",
-      "name": "Mussels in Bavarian sauce",
-      "image": "/menu-assets/ryba_moreprodukty/mussels-bavarian.webp",
-      "description": "",
-      "price": "1555 ₽",
-      "weight": "520"
-    },
-    {
-      "sectionId": "sousy",
-      "name": "Sweet chili",
-      "image": "/menu-assets/sousy/sweet-chili.webp",
-      "description": "",
-      "price": "150 ₽",
-      "weight": "50"
-    },
-    {
-      "sectionId": "sousy",
-      "name": "Ketchup",
-      "image": "/menu-assets/sousy/ketchup.webp",
-      "description": "",
-      "price": "150 ₽",
-      "weight": "50"
-    },
-    {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "Ranch",
-      "image": "/menu-assets/sousy/ranch-sauce.webp",
+      "image": "/menu-assets/sauces/ranch-sauce.webp",
       "description": "",
       "price": "250 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "BBQ sauce",
-      "image": "/menu-assets/sousy/bbq-sauce.webp",
+      "image": "/menu-assets/sauces/bbq-sauce.webp",
       "description": "",
       "price": "250 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "Tkemali",
-      "image": "/menu-assets/sousy/tkemali.webp",
+      "image": "/menu-assets/sauces/tkemali.webp",
       "description": "",
       "price": "250 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "Honey lime",
-      "image": "/menu-assets/sousy/honey-lime.webp",
+      "image": "/menu-assets/sauces/honey-lime.webp",
       "description": "",
       "price": "250 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "Tomato",
-      "image": "/menu-assets/sousy/tomato-sauce.webp",
+      "image": "/menu-assets/sauces/tomato-sauce.webp",
       "description": "",
       "price": "250 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "Jack Daniel's",
-      "image": "/menu-assets/sousy/jack-daniels-sauce.webp",
+      "image": "/menu-assets/sauces/jack-daniels-sauce.webp",
       "description": "",
       "price": "300 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "Cheese",
-      "image": "/menu-assets/sousy/cheese-sauce.png",
+      "image": "/menu-assets/sauces/cheese-sauce.webp",
       "description": "",
       "price": "300 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "Oyster",
-      "image": "/menu-assets/sousy/oyster-sauce.webp",
+      "image": "/menu-assets/sauces/oyster-sauce.webp",
       "description": "",
       "price": "300 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "Narsharab",
-      "image": "/menu-assets/sousy/narsharab.webp",
+      "image": "/menu-assets/sauces/narsharab.webp",
       "description": "",
       "price": "300 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "Satsebeli",
-      "image": "/menu-assets/sousy/satsebeli-sauce.webp",
+      "image": "/menu-assets/sauces/satsebeli-sauce.webp",
       "description": "",
       "price": "300 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "Cream mushroom",
-      "image": "/menu-assets/sousy/cream-mushroom-sauce.webp",
+      "image": "/menu-assets/sauces/cream-mushroom-sauce.webp",
       "description": "",
       "price": "300 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "sousy",
+      "sectionId": "sauces",
       "name": "Pepper",
-      "image": "/menu-assets/sousy/pepper-sauce.webp",
+      "image": "/menu-assets/sauces/pepper-sauce.webp",
       "description": "",
       "price": "300 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "deserty",
+      "sectionId": "desserts",
       "name": "Berry millefeuille with mango-passion fruit sauce",
-      "image": "/menu-assets/deserty/berry-millefeuille.webp",
+      "image": "/menu-assets/desserts/berry-millefeuille.webp",
       "description": "",
       "price": "720 ₽",
       "weight": "200"
     },
     {
-      "sectionId": "deserty",
+      "sectionId": "desserts",
       "name": "Chocolate fondant with vanilla ice cream",
-      "image": "/menu-assets/deserty/fondant.webp",
+      "image": "/menu-assets/desserts/fondant.webp",
       "description": "",
       "price": "690 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "deserty",
+      "sectionId": "desserts",
       "name": "Honey cake with berries GRUT style",
-      "image": "/menu-assets/deserty/medovik.webp",
+      "image": "/menu-assets/desserts/medovik.webp",
       "description": "",
       "price": "550 ₽",
       "weight": "130"
     },
     {
-      "sectionId": "deserty",
+      "sectionId": "desserts",
       "name": "New York cheesecake with berry sauce",
-      "image": "/menu-assets/deserty/cheesecake.webp",
+      "image": "/menu-assets/desserts/cheesecake.webp",
       "description": "",
       "price": "550 ₽",
       "weight": "130"
     },
     {
-      "sectionId": "deserty",
+      "sectionId": "desserts",
+      "name": "Napoleon cake",
+      "image": "/menu-assets/desserts/napoleon.webp",
+      "description": "",
+      "price": "660 ₽",
+      "weight": "150"
+    },
+    {
+      "sectionId": "desserts",
       "name": "Spiced carrot cake with cheese cream and pecan",
-      "image": "/menu-assets/deserty/carrot-cake.webp",
+      "image": "/menu-assets/desserts/carrot-cake.webp",
       "description": "",
       "price": "400 ₽",
       "weight": "130"
     },
     {
-      "sectionId": "deserty",
+      "sectionId": "desserts",
       "name": "Ice cream (Vanilla dream / Belgian chocolate / Strawberry / Pistachio)",
-      "image": "/menu-assets/deserty/ice-cream.webp",
+      "image": "/menu-assets/desserts/ice-cream.webp",
       "description": "",
       "price": "270 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "deserty",
+      "sectionId": "desserts",
       "name": "Sorbet (Passion fruit-mango / Raspberry-strawberry)",
-      "image": "/menu-assets/deserty/sorbet.webp",
+      "image": "/menu-assets/desserts/sorbet.webp",
       "description": "",
       "price": "270 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "deserty",
+      "sectionId": "desserts",
       "name": "Fruit platter",
-      "image": "/menu-assets/deserty/fruit-platter.png",
+      "image": "/menu-assets/desserts/fruit-platter.webp",
       "description": "",
       "price": "1890 ₽",
       "weight": "1540"
     },
+
     {
-      "sectionId": "k_pivu",
-      "name": "Beer set «Two comrades»",
-      "image": "/menu-assets/k_pivu/two-comrades.webp",
-      "description": "Chicken wings in Jack Daniel's sauce, chicken sausages, garlic croutons, mini lamb chebureki, spring rolls, onion rings, duo of sauces",
-      "price": "2222 ₽",
-      "weight": "960"
-    },
-    {
-      "sectionId": "k_pivu",
-      "name": "Chicken wings in Jack Daniel's sauce",
-      "image": "/menu-assets/k_pivu/chicken-wings.webp",
-      "description": "",
-      "price": "760 ₽",
-      "weight": "350"
-    },
-    {
-      "sectionId": "k_pivu",
-      "name": "Beef jerky",
-      "image": "/menu-assets/k_pivu/dried-meat.webp",
-      "description": "",
-      "price": "660 ₽",
-      "weight": "60"
-    },
-    {
-      "sectionId": "k_pivu",
-      "name": "Fried/boiled shrimp",
-      "image": "/menu-assets/k_pivu/shrimp-boiled-fried.webp",
-      "description": "",
-      "price": "555 ₽",
-      "weight": "100"
-    },
-    {
-      "sectionId": "k_pivu",
-      "name": "Onion rings",
-      "image": "/menu-assets/k_pivu/onion-rings.webp",
-      "description": "",
-      "price": "350 ₽",
-      "weight": "60"
-    },
-    {
-      "sectionId": "k_pivu",
-      "name": "Karasau chips",
-      "image": "/menu-assets/k_pivu/chips-karasau.webp",
-      "description": "",
-      "price": "150 ₽",
-      "weight": "60"
-    },
-    {
-      "sectionId": "zacuski",
-      "name": "Bruschetta with avocado and sun-dried tomatoes",
-      "image": "/menu-assets/zacuski/bruschetta-avocado.webp",
-      "description": "",
-      "price": "260 ₽",
-      "weight": "60"
-    },
-    {
-      "sectionId": "zacuski",
-      "name": "Bruschetta with chicken pâté and chokeberry sauce",
-      "image": "/menu-assets/zacuski/bruschetta-chicken-pate.webp",
-      "description": "",
-      "price": "300 ₽",
-      "weight": "80"
-    },
-    {
-      "sectionId": "zacuski",
-      "name": "Bruschetta with lightly salted salmon and feta",
-      "image": "/menu-assets/zacuski/bruschetta-salmon.webp",
-      "description": "",
-      "price": "380 ₽",
-      "weight": "70"
-    },
-    {
-      "sectionId": "zacuski",
-      "name": "Bruschetta with bresaola, burrata and cherry tomatoes",
-      "image": "/menu-assets/zacuski/bruschetta-bresaola.webp",
-      "description": "",
-      "price": "330 ₽",
-      "weight": "80"
-    },
-    {
-      "sectionId": "zacuski",
-      "name": "Bruschetta with roast beef and Munich sauce",
-      "image": "/menu-assets/zacuski/bruschetta-rostbeef.webp",
-      "description": "",
-      "price": "430 ₽",
-      "weight": "70"
-    },
-    {
-      "sectionId": "zacuski",
+      "sectionId": "appetizers",
       "name": "Giant marinated olives",
-      "image": "/menu-assets/zacuski/olives.webp",
+      "image": "/menu-assets/appetizers/olives.webp",
       "description": "",
       "price": "690 ₽",
       "weight": "160"
     },
     {
-      "sectionId": "zacuski",
+      "sectionId": "appetizers",
+      "name": "Hummus with pesto sauce",
+      "image": "/menu-assets/appetizers/hummus-pesto.webp",
+      "description": "",
+      "price": "480 ₽",
+      "weight": "215"
+    },
+    {
+      "sectionId": "appetizers",
+      "name": "Lobio from red beans",
+      "image": "/menu-assets/appetizers/lobio.webp",
+      "description": "",
+      "price": "660 ₽",
+      "weight": "230"
+    },
+    {
+      "sectionId": "appetizers",
       "name": "Chicken pâté with cranberry confit",
-      "image": "/menu-assets/zacuski/chicken-pate.webp",
+      "image": "/menu-assets/appetizers/chicken-pate.webp",
       "description": "",
       "price": "550 ₽",
       "weight": "210"
     },
     {
-      "sectionId": "zacuski",
+      "sectionId": "appetizers",
       "name": "Burrata with tomato and eggplant",
-      "image": "/menu-assets/zacuski/stracciatella-tomatoes.webp",
+      "image": "/menu-assets/appetizers/stracciatella-tomatoes.webp",
       "description": "",
-      "price": "520 ₽",
+      "price": "620 ₽",
       "weight": "200"
     },
     {
-      "sectionId": "zacuski",
+      "sectionId": "appetizers",
+      "name": "Vitello tonnato",
+      "image": "/menu-assets/appetizers/vitello-tonnato.webp",
+      "description": "",
+      "price": "990 ₽",
+      "weight": "120"
+    },
+    {
+      "sectionId": "appetizers",
       "name": "Eggplant in oyster sauce with sesame and herbs",
-      "image": "/menu-assets/zacuski/eggplant-oyster.webp",
+      "image": "/menu-assets/appetizers/eggplant-oyster.webp",
       "description": "",
       "price": "700 ₽",
       "weight": "340"
     },
     {
-      "sectionId": "zacuski",
+      "sectionId": "appetizers",
       "name": "Fried suluguni cheese with tkemali sauce",
-      "image": "/menu-assets/zacuski/suluguni.webp",
+      "image": "/menu-assets/appetizers/suluguni.webp",
       "description": "",
       "price": "660 ₽",
       "weight": "200"
     },
     {
-      "sectionId": "zacuski",
-      "name": "Spring rolls with shrimp, 5 pcs",
-      "image": "/menu-assets/zacuski/spring-rolls.webp",
-      "description": "",
-      "price": "850 ₽",
-      "weight": "190"
-    },
-    {
-      "sectionId": "zacuski",
+      "sectionId": "appetizers",
       "name": "Herring with baby potatoes and Borodinsky bread",
-      "image": "/menu-assets/zacuski/herring-baby-potatoes.webp",
+      "image": "/menu-assets/appetizers/herring-baby-potatoes.webp",
       "description": "",
       "price": "590 ₽",
       "weight": "240"
     },
     {
-      "sectionId": "zacuski",
+      "sectionId": "appetizers",
       "name": "Tuna tartare",
-      "image": "/menu-assets/zacuski/tartar-tuna.webp",
+      "image": "/menu-assets/appetizers/tartar-tuna.webp",
       "description": "",
       "price": "880 ₽",
       "weight": "180"
     },
     {
-      "sectionId": "zacuski",
+      "sectionId": "appetizers",
       "name": "Wagyu beef tartare",
-      "image": "/menu-assets/zacuski/tartar-beef.webp",
+      "image": "/menu-assets/appetizers/tartar-beef.webp",
       "description": "",
       "price": "999 ₽",
       "weight": "120"
     },
     {
-      "sectionId": "zacuski",
+      "sectionId": "appetizers",
       "name": "Shrimp tempura with wasabi sauce",
-      "image": "/menu-assets/zacuski/shrimp-wasabi.webp",
+      "image": "/menu-assets/appetizers/shrimp-wasabi.webp",
       "description": "",
       "price": "770 ₽",
       "weight": "190"
     },
     {
-      "sectionId": "zacuski_kompaniya",
+      "sectionId": "appetizers-party",
+      "name": "Eggplant «Parmigiano»",
+      "image": "/menu-assets/appetizers-party/eggplant-parmigiano.webp",
+      "description": "",
+      "price": "700 ₽",
+      "weight": "290"
+    },
+    {
+      "sectionId": "appetizers-party",
+      "name": "Spring rolls with shrimp, 5 pcs",
+      "image": "/menu-assets/appetizers/spring-rolls.webp",
+      "description": "",
+      "price": "850 ₽",
+      "weight": "190"
+    },
+    {
+      "sectionId": "appetizers-party",
       "name": "Bruschetta assortment, 5 pcs",
-      "image": "/menu-assets/zacuski_kompaniya/bruschetta-assortment.webp",
+      "image": "/menu-assets/appetizers-party/bruschetta-assortment.webp",
       "description": "",
       "price": "1500 ₽",
       "weight": "360"
     },
     {
-      "sectionId": "zacuski_kompaniya",
+      "sectionId": "appetizers-party",
       "name": "Pickles assortment",
-      "image": "/menu-assets/zacuski_kompaniya/pickles-assortment.webp",
+      "image": "/menu-assets/appetizers-party/pickles-assortment.webp",
       "description": "",
       "price": "800 ₽",
       "weight": "360"
     },
     {
-      "sectionId": "zacuski_kompaniya",
+      "sectionId": "appetizers-party",
       "name": "Cheese assortment",
-      "image": "/menu-assets/zacuski_kompaniya/cheese-assortment.webp",
+      "image": "/menu-assets/appetizers-party/cheese-assortment.webp",
       "description": "Chechil, Maasdam, Parmesan, Caciotta, Mont d'Or, Camembert, Tête de Moine",
       "price": "1650 ₽",
       "weight": "260"
     },
     {
-      "sectionId": "zacuski_kompaniya",
+      "sectionId": "appetizers-party",
       "name": "Fish assortment",
-      "image": "/menu-assets/zacuski_kompaniya/fish-assortment.webp",
+      "image": "/menu-assets/appetizers-party/fish-assortment.webp",
       "description": "Salmon, butterfish",
       "price": "1750 ₽",
       "weight": "200"
     },
     {
-      "sectionId": "zacuski_kompaniya",
+      "sectionId": "appetizers-party",
       "name": "Meat assortment",
-      "image": "/menu-assets/zacuski_kompaniya/meat-assortment.webp",
+      "image": "/menu-assets/appetizers-party/meat-assortment.webp",
       "description": "Bresaola, roast beef, beef brisket, tongue, chicken roll",
       "price": "1900 ₽",
       "weight": "290"
     },
     {
-      "sectionId": "salaty",
-      "name": "Achichuk salad",
-      "image": "/menu-assets/salaty/achichuk.webp",
-      "description": "Recommended with steaks",
-      "price": "550 ₽",
-      "weight": "230"
-    },
-    {
-      "sectionId": "salaty",
-      "name": "Fresh vegetable salad",
-      "image": "/menu-assets/salaty/fresh-vegetable-salad.webp",
-      "description": "Dressing of your choice",
-      "price": "650 ₽",
-      "weight": "290"
-    },
-    {
-      "sectionId": "salaty",
+      "sectionId": "salads",
       "name": "Greek salad",
-      "image": "/menu-assets/salaty/greek-salad.webp",
+      "image": "/menu-assets/salads/greek-salad.webp",
       "description": "",
       "price": "750 ₽",
       "weight": "280"
     },
     {
-      "sectionId": "salaty",
+      "sectionId": "salads",
       "name": "Quinoa salad with roasted vegetables and herb sauce",
-      "image": "/menu-assets/salaty/quinoa-salad.webp",
+      "image": "/menu-assets/salads/quinoa-salad.webp",
       "description": "",
       "price": "600 ₽",
       "weight": "280"
     },
     {
-      "sectionId": "salaty",
+      "sectionId": "salads",
       "name": "Green salad with burrata",
-      "image": "/menu-assets/salaty/green-salad-stracciatella.webp",
+      "image": "/menu-assets/salads/green-salad-stracciatella.webp",
       "description": "",
       "price": "550 ₽",
       "weight": "130"
     },
     {
-      "sectionId": "salaty",
-      "name": "Salad with salmon and mini mozzarella",
-      "image": "/menu-assets/salaty/salmon-mozzarella-salad.webp",
-      "description": "",
-      "price": "990 ₽",
-      "weight": "140"
-    },
-    {
-      "sectionId": "salaty",
+      "sectionId": "salads",
       "name": "Olivier with lightly salted salmon and shrimp",
-      "image": "/menu-assets/salaty/olivier.webp",
+      "image": "/menu-assets/salads/olivier.webp",
       "description": "",
       "price": "1100 ₽",
       "weight": "260"
     },
     {
-      "sectionId": "salaty",
+      "sectionId": "salads",
       "name": "Niçoise with tuna",
-      "image": "/menu-assets/salaty/nicoise.webp",
+      "image": "/menu-assets/salads/nicoise.webp",
       "description": "",
       "price": "870 ₽",
       "weight": "260"
     },
     {
-      "sectionId": "salaty",
+      "sectionId": "salads",
       "name": "Caesar with shrimp",
-      "image": "/menu-assets/salaty/caesar-shrimp.webp",
+      "image": "/menu-assets/salads/caesar-shrimp.webp",
       "description": "",
       "price": "870 ₽",
       "weight": "190"
     },
     {
-      "sectionId": "salaty",
+      "sectionId": "salads",
       "name": "Caesar with chicken",
-      "image": "/menu-assets/salaty/caesar-chicken.webp",
+      "image": "/menu-assets/salads/caesar-chicken.webp",
       "description": "",
       "price": "770 ₽",
       "weight": "200"
     },
     {
-      "sectionId": "salaty",
-      "name": "Salad with chicken liver and mushrooms",
-      "image": "/menu-assets/salaty/chicken-liver-salad.webp",
-      "description": "",
-      "price": "670 ₽",
-      "weight": "220"
-    },
-    {
-      "sectionId": "salaty",
+      "sectionId": "salads",
       "name": "Salad with tongue and eggplant",
-      "image": "/menu-assets/salaty/tongue-salad.webp",
+      "image": "/menu-assets/salads/tongue-salad.webp",
       "description": "",
       "price": "950 ₽",
       "weight": "220"
     },
     {
-      "sectionId": "supy",
-      "name": "Pumpkin cream soup with burrata",
-      "image": "/menu-assets/supy/cream-soup.webp",
-      "description": "",
-      "price": "470 ₽",
-      "weight": "350"
-    },
-    {
-      "sectionId": "supy",
+      "sectionId": "soups",
       "name": "Tom yum with seafood",
-      "image": "/menu-assets/supy/tom-yam.webp",
+      "image": "/menu-assets/soups/tom-yam.webp",
       "description": "",
       "price": "880 ₽",
       "weight": "550"
     },
     {
-      "sectionId": "supy",
+      "sectionId": "soups",
       "name": "Chicken soup with homemade noodles",
-      "image": "/menu-assets/supy/chicken-soup.webp",
+      "image": "/menu-assets/soups/chicken-soup.webp",
       "description": "",
       "price": "450 ₽",
       "weight": "350"
     },
     {
-      "sectionId": "supy",
+      "sectionId": "soups",
       "name": "Borscht with veal",
-      "image": "/menu-assets/supy/borscht.webp",
+      "image": "/menu-assets/soups/borscht.webp",
       "description": "",
       "price": "650 ₽",
       "weight": "440"
     },
     {
-      "sectionId": "hleb",
+      "sectionId": "bread",
       "name": "Ciabatta",
-      "image": "/menu-assets/hleb/ciabatta.webp",
+      "image": "/menu-assets/bread/ciabatta.webp",
       "description": "",
       "price": "70 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "hleb",
+      "sectionId": "bread",
       "name": "French roll",
-      "image": "/menu-assets/hleb/bread-bun.webp",
+      "image": "/menu-assets/bread/bread-bun.webp",
       "description": "",
       "price": "70 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "hleb",
+      "sectionId": "bread",
       "name": "Scandinavian roll",
-      "image": "/menu-assets/hleb/scandinavian-roll.webp",
+      "image": "/menu-assets/bread/scandinavian-roll.webp",
       "description": "",
       "price": "70 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "hleb",
+      "sectionId": "bread",
       "name": "Borodinsky bread",
-      "image": "/menu-assets/hleb/borodinsky.webp",
+      "image": "/menu-assets/bread/borodinsky.webp",
       "description": "",
       "price": "70 ₽",
       "weight": "50"
     },
     {
-      "sectionId": "hleb",
+      "sectionId": "bread",
       "name": "Bread basket",
-      "image": "/menu-assets/hleb/bread-basket.webp",
+      "image": "/menu-assets/bread/bread-basket.webp",
       "description": "",
       "price": "250 ₽",
       "weight": "160"
     },
     {
-      "sectionId": "detskoe",
+      "sectionId": "kids",
       "name": "Vegetable salad",
-      "image": "/menu-assets/detskoe/vegetable-salad.webp",
+      "image": "/menu-assets/kids/vegetable-salad.webp",
       "description": "",
       "price": "350 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "detskoe",
+      "sectionId": "kids",
       "name": "Macaroni and cheese",
-      "image": "/menu-assets/detskoe/macaroni-cheese.webp",
+      "image": "/menu-assets/kids/macaroni-cheese.webp",
       "description": "",
       "price": "350 ₽",
       "weight": "100"
     },
     {
-      "sectionId": "detskoe",
+      "sectionId": "kids",
       "name": "Steamed cutlets",
-      "image": "/menu-assets/detskoe/steamed-cutlets.webp",
+      "image": "/menu-assets/kids/steamed-cutlets.webp",
       "description": "",
       "price": "450 ₽",
       "weight": "230"
     },
     {
-      "sectionId": "detskoe",
+      "sectionId": "kids",
       "name": "Chicken soup",
-      "image": "/menu-assets/detskoe/detskoe-chicken-soup.webp",
+      "image": "/menu-assets/kids/kids-chicken-soup.webp",
       "description": "",
       "price": "350 ₽",
       "weight": "230"
     },
     {
-      "sectionId": "detskoe",
+      "sectionId": "kids",
       "name": "Mini burger with beef",
-      "image": "/menu-assets/detskoe/mini-burger-beef.webp",
+      "image": "/menu-assets/kids/mini-burger-beef.webp",
       "description": "",
       "price": "450 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "detskoe",
+      "sectionId": "kids",
       "name": "Caesar with chicken (kids)",
-      "image": "/menu-assets/detskoe/caesar-chicken-kids.webp",
+      "image": "/menu-assets/kids/caesar-chicken-kids.webp",
       "description": "",
       "price": "450 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "detskoe",
+      "sectionId": "kids",
       "name": "Mini burger with chicken",
-      "image": "/menu-assets/detskoe/mini-burger-chicken.webp",
+      "image": "/menu-assets/kids/mini-burger-chicken.webp",
       "description": "",
       "price": "420 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "detskoe",
+      "sectionId": "kids",
       "name": "Nuggets",
-      "image": "/menu-assets/detskoe/nuggets.webp",
+      "image": "/menu-assets/kids/nuggets.webp",
       "description": "",
       "price": "400 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "detskoe",
+      "sectionId": "kids",
       "name": "Fruit mix",
-      "image": "/menu-assets/detskoe/fruit-mix.webp",
+      "image": "/menu-assets/kids/fruit-mix.webp",
       "description": "",
       "price": "350 ₽",
       "weight": "220"
     },
     {
-      "sectionId": "detskoe",
+      "sectionId": "kids",
       "name": "Cheese sticks",
-      "image": "/menu-assets/detskoe/cheese-sticks.webp",
+      "image": "/menu-assets/kids/cheese-sticks.webp",
       "description": "",
       "price": "350 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "banket",
+      "sectionId": "banquet",
       "name": "Grilled meat platter",
-      "image": "/menu-assets/banket/meat-platter.webp",
+      "image": "/menu-assets/banquet/meat-platter.webp",
       "description": ""
     },
     {
-      "sectionId": "banket",
+      "sectionId": "banquet",
       "name": "Fried suluguni cheese",
-      "image": "/menu-assets/banket/suluguni.webp",
+      "image": "/menu-assets/banquet/suluguni.webp",
       "description": ""
     },
     {
-      "sectionId": "banket",
+      "sectionId": "banquet",
       "name": "Bruschetta assortment, 5 pcs",
-      "image": "/menu-assets/banket/bruschetta-assortment.webp",
+      "image": "/menu-assets/banquet/bruschetta-assortment.webp",
       "description": ""
     },
     {
-      "sectionId": "banket",
+      "sectionId": "banquet",
       "name": "Vegetable platter",
-      "image": "/menu-assets/banket/vegetable-platter.webp",
+      "image": "/menu-assets/banquet/vegetable-platter.webp",
       "description": ""
     },
     {
-      "sectionId": "banket",
+      "sectionId": "banquet",
       "name": "Herring with baby potatoes and Borodinsky bread",
-      "image": "/menu-assets/banket/herring-baby-potatoes.webp",
+      "image": "/menu-assets/banquet/herring-baby-potatoes.webp",
       "description": ""
     },
+
     {
-      "sectionId": "banket",
+      "sectionId": "banquet",
       "name": "Fruit platter",
-      "image": "/menu-assets/banket/fruit-platter.webp",
+      "image": "/menu-assets/banquet/fruit-platter.webp",
       "description": ""
     },
     {
-      "sectionId": "banket",
+      "sectionId": "banquet",
       "name": "Bread basket",
-      "image": "/menu-assets/banket/bread-basket.webp",
+      "image": "/menu-assets/banquet/bread-basket.webp",
       "description": ""
+    },
+    {
+      "sectionId": "meat-poultry",
+      "name": "Pike and zander cutlets with mashed potatoes and dill sauce",
+      "image": "/menu-assets/fish-seafood/pike-perch-cutlets.webp",
+      "description": "",
+      "price": "1200 ₽",
+      "weight": "330"
+    },
+    {
+      "sectionId": "meat-poultry",
+      "name": "Mussels in Bavarian sauce",
+      "image": "/menu-assets/fish-seafood/mussels-bavarian.webp",
+      "description": "",
+      "price": "1555 ₽",
+      "weight": "520"
+    },
+    {
+      "sectionId": "beer-snacks",
+      "name": "Beer set «Two comrades»",
+      "image": "/menu-assets/beer-snacks/two-comrades.webp",
+      "description": "Chicken wings in Jack Daniel's sauce, chicken sausages, garlic croutons, mini lamb chebureki, spring rolls, onion rings, duo of sauces",
+      "price": "2222 ₽",
+      "weight": "960"
+    },
+    {
+      "sectionId": "beer-snacks",
+      "name": "Chicken wings in Jack Daniel's sauce",
+      "image": "/menu-assets/beer-snacks/chicken-wings.webp",
+      "description": "",
+      "price": "760 ₽",
+      "weight": "350"
+    },
+    {
+      "sectionId": "beer-snacks",
+      "name": "Beef jerky",
+      "image": "/menu-assets/beer-snacks/dried-meat.webp",
+      "description": "",
+      "price": "660 ₽",
+      "weight": "60"
+    },
+    {
+      "sectionId": "beer-snacks",
+      "name": "Fried/boiled shrimp",
+      "image": "/menu-assets/beer-snacks/shrimp-boiled-fried.webp",
+      "description": "",
+      "price": "555 ₽",
+      "weight": "100"
+    },
+    {
+      "sectionId": "beer-snacks",
+      "name": "Onion rings",
+      "image": "/menu-assets/beer-snacks/onion-rings.webp",
+      "description": "",
+      "price": "350 ₽",
+      "weight": "60"
+    },
+    {
+      "sectionId": "beer-snacks",
+      "name": "Karasau chips",
+      "image": "/menu-assets/beer-snacks/chips-karasau.webp",
+      "description": "",
+      "price": "150 ₽",
+      "weight": "60"
     }
   ]
 }

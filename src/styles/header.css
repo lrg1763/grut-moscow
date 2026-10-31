@@ -1,10 +1,13 @@
 /* Header — Open Sans Regular; локальный semibold — var(--font-header) при необходимости */
 .header {
-  position: relative;
+  position: sticky;
+  top: 0;
   /* Выше .max-social-fab (70), иначе модалки внутри шапки рисуются под кнопкой MAX */
   z-index: 100;
   border-bottom: 1px solid var(--color-border);
-  background-color: var(--color-bg);
+  background-color: var(--color-header-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   min-height: 6.5625rem; /* 105px */
   font-family: var(--font-open-sans);
 }
@@ -106,11 +109,11 @@
 }
 
 .header__nav-link:hover {
-  color: var(--color-text);
+  color: var(--color-accent);
 }
 
 .header__nav-link--active {
-  color: var(--color-text);
+  color: var(--color-accent);
 }
 
 .header__nav-link:active {
@@ -155,7 +158,7 @@
   display: none;
   position: fixed;
   inset: 0;
-  z-index: 1000;
+  z-index: 10060;
   background: rgba(0, 0, 0, 0.6);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
@@ -187,7 +190,7 @@
   transform: translateX(100%);
   transition: transform 0.28s cubic-bezier(0.32, 0.72, 0, 1);
   overflow-y: auto;
-  z-index: 1001;
+  z-index: 10061;
   pointer-events: auto;
   border-left: 1px solid var(--color-border);
 }
@@ -305,7 +308,7 @@
   background: var(--color-hover-bg);
 }
 
-/* Смена языка — триггер с стрелкой, по клику открывается модальное окно */
+/* Смена языка — кнопка-переключатель RU/EN */
 .lang-switcher {
   display: flex;
   align-items: center;
@@ -318,25 +321,25 @@
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  padding: 0.35rem 0;
+  padding: 0.35rem 0.75rem;
   font-size: clamp(0.74rem, 1.85vw, 0.9rem);
   font-family: inherit;
   font-weight: 400;
   color: var(--color-text);
   background: transparent;
   border: none;
-  border-radius: var(--radius-ui);
+  border-radius: 999px;
   cursor: pointer;
   transition: color 0.2s ease, background 0.15s ease;
 }
 
 .lang-switcher__trigger:hover {
-  color: var(--color-text);
+  color: var(--color-accent);
 }
 
 .lang-switcher__trigger:focus {
   outline: none;
-  color: var(--color-text);
+  color: var(--color-accent);
 }
 
 .lang-switcher__trigger-label {
@@ -529,7 +532,7 @@
 .header-menu-modal-overlay {
   position: fixed;
   inset: 0;
-  z-index: 9996;
+  z-index: 10062;
   background: transparent;
   opacity: 0;
   visibility: hidden;
@@ -543,7 +546,7 @@
 
 .header-menu-modal {
   position: fixed;
-  z-index: 9997;
+  z-index: 10063;
   font-family: var(--font-open-sans);
   background: var(--color-bg);
   border: 1px solid var(--color-border);

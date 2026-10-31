@@ -232,7 +232,7 @@
   border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: var(--radius-ui);
   padding: 1.5rem 1.25rem 1.25rem;
-  font-family: 'Martian Mono', monospace;
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   animation: cocktailsCompositionSlideIn 0.35s cubic-bezier(0.33, 1, 0.68, 1);
 }
 

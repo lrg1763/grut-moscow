@@ -17,7 +17,7 @@ export default function DishPhoto({
         <span className={soonLabelClassName}>{soonLabel}</span>
       ) : (
         <img
-          src={imageSrc}
+          src={imageSrc || PLACEHOLDER_IMAGE}
           alt={name}
           className={imageClassName}
           loading="lazy"

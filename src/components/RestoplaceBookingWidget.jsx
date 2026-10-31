@@ -28,7 +28,7 @@ export default function RestoplaceBookingWidget({ banquet = false, title, fallba
         className="booking-page__widget-frame"
         src={iframeSrc}
         title={title}
-        loading="eager"
+        loading="lazy"
         referrerPolicy="strict-origin-when-cross-origin"
       />
       <a

@@ -258,6 +258,11 @@
   height: 100%;
   object-fit: cover;
   object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.dish-card:hover .dish-card__image {
+  transform: scale(1.045);
 }
 
 .dish-card__name {
@@ -297,7 +302,7 @@
   margin: 0;
   font-size: 0.8125rem;
   font-weight: 600;
-  color: var(--color-text);
+  color: #fff;
   font-variant-numeric: tabular-nums;
 }
 

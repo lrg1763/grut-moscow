@@ -55,7 +55,7 @@ export default function BanquetZoneModal({ zone, onClose }) {
                 <img
                   className="banquet-zone-modal__photo"
                   src={getAssetUrl(src)}
-                  alt={`${zoneTitle} — ${index + 1}`}
+                  alt={`${zoneTitle} ${index + 1}`}
                   decoding="async"
                 />
               ) : (

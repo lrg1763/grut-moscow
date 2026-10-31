@@ -16,21 +16,21 @@ export default function BanquetsPage() {
       <div className="content-column banquets-page__content">
         <PageSection title={t.banquetsHeroTitle} intro={t.banquetsHeroText} />
 
-        <PageSection className="banquets-page__hero-wordmark-section">
-          <div className="banquets-page__hero-wordmark" aria-hidden="true">
-            <img
-              className="banquets-page__hero-wordmark-img banquets-page__hero-wordmark-img--mobile"
-              src={getAssetUrl('/banquets/frame-4-1.svg')}
-              alt=""
-              decoding="async"
-            />
-            <img
-              className="banquets-page__hero-wordmark-img banquets-page__hero-wordmark-img--desktop"
-              src={getAssetUrl('/banquets/frame-9.svg')}
-              alt=""
-              decoding="async"
-            />
-          </div>
+        <PageSection className="banquets-page__hero-stats-section">
+          <ul className="banquets-page__hero-stats">
+            <li className="banquets-page__hero-stat">
+              <span className="banquets-page__hero-stat-value">10</span>
+              <span className="banquets-page__hero-stat-label">{t.banquetsFactYearsLabel}</span>
+            </li>
+            <li className="banquets-page__hero-stat">
+              <span className="banquets-page__hero-stat-value">150</span>
+              <span className="banquets-page__hero-stat-label">{t.banquetsFactBuffetLabel}</span>
+            </li>
+            <li className="banquets-page__hero-stat">
+              <span className="banquets-page__hero-stat-value">120</span>
+              <span className="banquets-page__hero-stat-label">{t.banquetsFactBanquetLabel}</span>
+            </li>
+          </ul>
         </PageSection>
 
         <PageSection className="banquets-page__convenience" title={t.banquetsConvenienceTitle}>

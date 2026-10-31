@@ -18,7 +18,7 @@
 }
 
 .modal {
-  font-family: 'Manrope', sans-serif;
+  font-family: var(--font-open-sans);
   background: #0b0b0b;
   border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: var(--radius-ui);

@@ -27,6 +27,15 @@
   --color-image-placeholder: #1a1a1a;
   --color-modal-backdrop: rgba(0, 0, 0, 0.9);
   --color-modal-close-bg: rgba(20, 20, 20, 0.98);
+  --color-map-marker-bg: #1a1a1a;
+  --color-map-marker-text: #ffffff;
+  /* Тёплый акцент — цены, активная навигация */
+  --color-accent: #c19a5b;
+  /* Полупрозрачный фон липкой шапки */
+  --color-header-bg: rgba(10, 10, 10, 0.72);
+  /* Алиасы токенов темы */
+  --bg: var(--color-bg);
+  --primary: var(--color-btn-bg);
   /* Open Sans — Google Fonts (index.html); локальный semibold — var(--font-header) точечно */
   --font-open-sans: 'Open Sans', sans-serif;
   /* Глиф ₽: Noto Sans стабильнее в связке с кастомными шрифтами */
@@ -44,7 +53,9 @@
 html {
   font-size: 110%;
   scroll-behavior: smooth;
+  /* clip не создаёт scroll-контейнер — не ломает position: sticky у шапки */
   overflow-x: hidden;
+  overflow-x: clip;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -52,6 +63,7 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   overflow-x: hidden;
+  overflow-x: clip;
 }
 
 * {

@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { SECTION_SLUG_TO_ID, SECTION_ID_TO_SLUG } from '../constants'
+import { SECTION_SLUG_TO_ID } from '../constants'
 
 export function useActiveSection(sections) {
   const [activeSectionId, setActiveSectionId] = useState('')
@@ -18,8 +18,7 @@ export function useActiveSection(sections) {
 
   useEffect(() => {
     if (activeSectionId) {
-      const slug = SECTION_ID_TO_SLUG[activeSectionId] ?? activeSectionId
-      window.location.hash = slug
+      window.location.hash = activeSectionId
     }
   }, [activeSectionId])
 

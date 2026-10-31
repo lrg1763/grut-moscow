@@ -11,7 +11,7 @@ export default function HomePage() {
   const base = import.meta.env.BASE_URL
 
   const bgSlides = useMemo(
-    () => ['bg-1.png', 'bg-2.png', 'bg-3.png'].map((file) => `${base}images/home-slideshow/${file}`),
+    () => ['bg-1.webp', 'bg-2.webp', 'bg-3.webp'].map((file) => `${base}images/home-slideshow/${file}`),
     [base]
   )
 
