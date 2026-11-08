@@ -115,7 +115,7 @@
       "name": "Chicken breast shashlik",
       "image": "/menu-assets/grill/chicken-shashlik.webp",
       "description": "",
-      "price": "650 ₽",
+      "price": "790 ₽",
       "weight": "270"
     },
     {
@@ -123,7 +123,7 @@
       "name": "Beef lyulya-kebab",
       "image": "/menu-assets/grill/lulya-beef.webp",
       "description": "",
-      "price": "1200 ₽",
+      "price": "1500 ₽",
       "weight": "270"
     },
     {
@@ -149,14 +149,6 @@
       "description": "",
       "price": "12000 ₽",
       "weight": "1510"
-    },
-    {
-      "sectionId": "grill",
-      "name": "Argentine langoustines, 5 pcs",
-      "image": "/menu-assets/grill/langoustines.webp",
-      "description": "",
-      "price": "1300 ₽",
-      "weight": "250"
     },
     {
       "sectionId": "grill",
@@ -187,7 +179,7 @@
       "name": "Seafood assortment",
       "image": "/menu-assets/grill/seafood-assortment.webp",
       "description": "Trout, tuna, langoustines, mussels, squid",
-      "price": "3500 ₽",
+      "price": "3900 ₽",
       "weight": "800"
     },
     {
@@ -243,7 +235,7 @@
       "name": "French fries",
       "image": "/menu-assets/sides/fries.webp",
       "description": "",
-      "price": "299 ₽",
+      "price": "300 ₽",
       "weight": "150"
     },
     {
@@ -251,7 +243,7 @@
       "name": "Quinoa",
       "image": "/menu-assets/sides/quinoa.webp",
       "description": "",
-      "price": "350 ₽",
+      "price": "250 ₽",
       "weight": "150"
     },
     {
@@ -274,7 +266,7 @@
       "name": "Farmer's lamb burger",
       "image": "/menu-assets/grill/farmer-burger.webp",
       "description": "",
-      "price": "1111 ₽",
+      "price": "1200 ₽",
       "weight": "370"
     },
     {
@@ -330,7 +322,7 @@
       "name": "Lamb schnitzel with tomatoes and eggplant in sweet and sour sauce",
       "image": "/menu-assets/meat-poultry/lamb-schnitzel.webp",
       "description": "",
-      "price": "1200 ₽",
+      "price": "1400 ₽",
       "weight": "350"
     },
     {
@@ -443,7 +435,7 @@
       "name": "Berry millefeuille with mango-passion fruit sauce",
       "image": "/menu-assets/desserts/berry-millefeuille.webp",
       "description": "",
-      "price": "720 ₽",
+      "price": "650 ₽",
       "weight": "200"
     },
     {
@@ -507,7 +499,7 @@
       "name": "Fruit platter",
       "image": "/menu-assets/desserts/fruit-platter.webp",
       "description": "",
-      "price": "1890 ₽",
+      "price": "2100 ₽",
       "weight": "1540"
     },
 
@@ -524,7 +516,7 @@
       "name": "Hummus with pesto sauce",
       "image": "/menu-assets/appetizers/hummus-pesto.webp",
       "description": "",
-      "price": "480 ₽",
+      "price": "550 ₽",
       "weight": "215"
     },
     {
@@ -572,7 +564,7 @@
       "name": "Fried suluguni cheese with tkemali sauce",
       "image": "/menu-assets/appetizers/suluguni.webp",
       "description": "",
-      "price": "660 ₽",
+      "price": "600 ₽",
       "weight": "200"
     },
     {
@@ -596,7 +588,7 @@
       "name": "Wagyu beef tartare",
       "image": "/menu-assets/appetizers/tartar-beef.webp",
       "description": "",
-      "price": "999 ₽",
+      "price": "990 ₽",
       "weight": "120"
     },
     {
@@ -660,7 +652,7 @@
       "name": "Meat assortment",
       "image": "/menu-assets/appetizers-party/meat-assortment.webp",
       "description": "Bresaola, roast beef, beef brisket, tongue, chicken roll",
-      "price": "1900 ₽",
+      "price": "3000 ₽",
       "weight": "290"
     },
     {
@@ -732,7 +724,7 @@
       "name": "Tom yum with seafood",
       "image": "/menu-assets/soups/tom-yam.webp",
       "description": "",
-      "price": "880 ₽",
+      "price": "990 ₽",
       "weight": "550"
     },
     {
@@ -880,19 +872,11 @@
       "weight": "330"
     },
     {
-      "sectionId": "meat-poultry",
-      "name": "Mussels in Bavarian sauce",
-      "image": "/menu-assets/fish-seafood/mussels-bavarian.webp",
-      "description": "",
-      "price": "1555 ₽",
-      "weight": "520"
-    },
-    {
       "sectionId": "beer-snacks",
       "name": "Beer set «Two comrades»",
       "image": "/menu-assets/beer-snacks/two-comrades.webp",
       "description": "Chicken wings in Jack Daniel's sauce, chicken sausages, garlic croutons, mini lamb chebureki, spring rolls, onion rings, duo of sauces",
-      "price": "2222 ₽",
+      "price": "2500 ₽",
       "weight": "960"
     },
     {
@@ -908,7 +892,7 @@
       "name": "Beef jerky",
       "image": "/menu-assets/beer-snacks/dried-meat.webp",
       "description": "",
-      "price": "660 ₽",
+      "price": "600 ₽",
       "weight": "60"
     },
     {
@@ -916,7 +900,7 @@
       "name": "Fried/boiled shrimp",
       "image": "/menu-assets/beer-snacks/shrimp-boiled-fried.webp",
       "description": "",
-      "price": "555 ₽",
+      "price": "550 ₽",
       "weight": "100"
     },
     {

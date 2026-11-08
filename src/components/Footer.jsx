@@ -3,6 +3,8 @@ import { useLangContext } from '../context/LangContext'
 import { translations } from '../i18n'
 import { LEGAL_ROUTE_ENTRIES } from '../routeRegistry'
 
+const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'dev'
+
 export default function Footer() {
   const { lang } = useLangContext()
   const t = translations[lang]
@@ -25,6 +27,7 @@ export default function Footer() {
             </nav>
           </div>
         </div>
+        <p className="footer__version">v{APP_VERSION}</p>
       </div>
     </footer>
   )
