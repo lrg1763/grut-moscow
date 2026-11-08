@@ -34,8 +34,8 @@
 
 .events-page__photo-cell:hover,
 .events-page__photo-cell:focus-within {
-  border-color: rgba(255, 255, 255, 0.28);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+  border-color: #fff;
+  box-shadow: 0 0 0 1px #fff;
 }
 
 .events-page__photo {

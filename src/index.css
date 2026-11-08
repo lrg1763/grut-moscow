@@ -5,34 +5,37 @@
   -webkit-font-smoothing: antialiased;
   --page-margin-x: 1.25rem;
   --touch-min: 44px;
-  /* Тёмная тема (единственная) */
-  --color-bg: #0a0a0a;
-  --color-bg-card: #141414;
-  --color-text: #e8e8e8;
-  --color-text-muted: #9a9a9a;
-  --color-text-muted-2: #8a8a8a;
-  --color-text-muted-3: #6a6a6a;
-  --color-border: #2a2a2a;
-  --color-border-soft: #2a2a2a;
-  --color-border-card: #252525;
-  --color-btn-active-bg: #e8e8e8;
-  --color-btn-active-text: #0a0a0a;
+  /* Тёмная тема (единственная): глубокий графит, но без чистого чёрного */
+  --color-bg: #0f0e0d;
+  /* Секции, панели, информационные блоки — на шаг светлее фона сайта */
+  --color-bg-card: #151413;
+  /* Карточки внутри секций — ещё на шаг светлее, чтобы читались объёмно */
+  --color-bg-elevated: #1b1a18;
+  --color-text: #e6e3de;
+  --color-text-muted: #9d9992;
+  --color-text-muted-2: #8b867f;
+  --color-text-muted-3: #69655e;
+  --color-border: #2e2a25;
+  --color-border-soft: #26231f;
+  --color-border-card: #2c2823;
+  --color-btn-active-bg: #e6e3de;
+  --color-btn-active-text: #0f0e0d;
   --color-btn-hover: #fff;
   --color-btn-bg: #fff;
-  --color-btn-text: #0a0a0a;
-  --color-btn-hover-bg: #e8e8e8;
-  --color-hover-bg: #1f1f1f;
-  --color-hover-bg-2: #252525;
-  --color-card-shadow: rgba(0, 0, 0, 0.5);
-  --color-image-placeholder: #1a1a1a;
-  --color-modal-backdrop: rgba(0, 0, 0, 0.9);
-  --color-modal-close-bg: rgba(20, 20, 20, 0.98);
-  --color-map-marker-bg: #1a1a1a;
+  --color-btn-text: #0f0e0d;
+  --color-btn-hover-bg: #e6e3de;
+  --color-hover-bg: #201e1b;
+  --color-hover-bg-2: #26231f;
+  --color-card-shadow: rgba(0, 0, 0, 0.55);
+  --color-image-placeholder: #1b1a18;
+  --color-modal-backdrop: rgba(8, 7, 7, 0.9);
+  --color-modal-close-bg: rgba(27, 26, 24, 0.98);
+  --color-map-marker-bg: #1b1a18;
   --color-map-marker-text: #ffffff;
   /* Тёплый акцент — цены, активная навигация */
   --color-accent: #c19a5b;
   /* Полупрозрачный фон липкой шапки */
-  --color-header-bg: rgba(10, 10, 10, 0.72);
+  --color-header-bg: rgba(15, 14, 13, 0.72);
   /* Алиасы токенов темы */
   --bg: var(--color-bg);
   --primary: var(--color-btn-bg);
@@ -40,8 +43,8 @@
   --font-open-sans: 'Open Sans', sans-serif;
   /* Глиф ₽: Noto Sans стабильнее в связке с кастомными шрифтами */
   --font-ruble: 'Noto Sans', var(--font-open-sans), system-ui, sans-serif;
-  /* Заголовки страниц и секций (Qwertu) */
-  --font-heading-display: 'Qwertu', var(--font-open-sans), system-ui, sans-serif;
+  /* Заголовки страниц и секций (Default Normal) */
+  --font-heading-display: 'Default Normal', var(--font-open-sans), system-ui, sans-serif;
   --font-header: 'Open Sans Header', var(--font-open-sans);
   --radius-ui: 10px;
   /* Равные отступы между пунктами навигации и языком в шапке (десктоп) */

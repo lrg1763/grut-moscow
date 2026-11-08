@@ -371,13 +371,13 @@
 }
 
 @media (max-width: 768px) {
-  /* Как до Open Sans Regular в десктопной полосе: локальный semibold в шапке и меню */
+  /* Тот же шрифт, что и в десктопной полосе навигации */
   .header {
-    font-family: var(--font-heading-display);
+    font-family: var(--font-open-sans);
   }
 
   .header__menu {
-    font-family: inherit;
+    font-family: var(--font-open-sans);
     font-weight: unset;
   }
 
@@ -389,13 +389,13 @@
   .header__menu-links .header__nav-link {
     justify-content: center;
     text-align: center;
-    font-weight: 500;
+    font-weight: 400;
   }
 
   .header__menu-links .header__menu-mobile-picker-trigger {
     justify-content: center;
     text-align: center;
-    font-weight: 500;
+    font-weight: 400;
   }
 
   .header__menu-controls {
@@ -403,12 +403,12 @@
   }
 
   .header__menu-lang-title {
-    font-weight: 500;
-    font-family: var(--font-heading-display);
+    font-weight: 400;
+    font-family: var(--font-open-sans);
   }
 
   .header__menu-lang-option {
-    font-family: var(--font-heading-display);
+    font-family: var(--font-open-sans);
     font-weight: unset;
   }
 
@@ -418,7 +418,7 @@
     box-sizing: border-box;
     padding: 0.95rem 0.75rem 0.95rem 0.9rem;
     font-size: 1.08rem;
-    font-weight: 500;
+    font-weight: 400;
     line-height: 1.35;
     min-height: 50px;
     text-align: center;
@@ -426,25 +426,25 @@
   }
 
   .lang-modal {
-    font-family: var(--font-heading-display);
+    font-family: var(--font-open-sans);
   }
 
   .lang-modal__option {
-    font-weight: 500;
+    font-weight: 400;
     text-transform: none;
   }
 
   .header-menu-modal {
-    font-family: var(--font-heading-display);
+    font-family: var(--font-open-sans);
   }
 
   .header-menu-modal__option {
-    font-weight: 500;
+    font-weight: 400;
     text-transform: none;
   }
 
   .header-menu-modal__option--nav-main-menu {
-    font-family: var(--font-heading-display);
+    font-family: var(--font-open-sans);
     font-weight: 400;
     letter-spacing: normal;
     text-transform: none;

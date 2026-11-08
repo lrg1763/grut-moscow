@@ -1,4 +1,4 @@
-/* Страница брони: Open Sans; заголовки героя/формы — Qwertu; «Забронировать» — Opinion Pro Condensed */
+/* Страница брони: Open Sans; заголовки героя/формы — Default Normal; «Забронировать» — Opinion Pro Condensed */
 .booking-page {
   font-family: var(--font-open-sans);
   font-weight: 400;
@@ -17,7 +17,7 @@
 }
 
 .booking-page__content > .page-section {
-  border-color: #111;
+  border-color: var(--color-border);
 }
 
 .booking-page__form {
@@ -37,7 +37,7 @@
   border: none;
   border-radius: 0;
   overflow: hidden;
-  background: #000;
+  background: var(--color-bg-card);
   position: relative;
   z-index: 1;
 }
@@ -49,7 +49,7 @@
   min-height: 620px;
   height: clamp(620px, 78dvh, 820px);
   border: 0;
-  background: #000;
+  background: var(--color-bg-card);
   color-scheme: dark;
   pointer-events: auto;
   touch-action: auto;
@@ -61,8 +61,8 @@
 
 @media (min-width: 769px) {
   .booking-page__section--form {
-    background: #000;
-    border-color: #111;
+    background: var(--color-bg-card);
+    border-color: var(--color-border);
   }
 
   .booking-page__section--form .booking-page__widget {

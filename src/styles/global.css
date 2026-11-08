@@ -89,7 +89,7 @@
 
 .app__page--with-bg {
   position: relative;
-  background-color: #000;
+  background-color: var(--color-bg);
 }
 
 .app__page--with-bg::before {
@@ -98,7 +98,7 @@
   z-index: -1;
   inset: 0;
   min-height: 100%;
-  background-color: #000;
+  background-color: var(--color-bg);
 }
 
 .main {
@@ -124,7 +124,7 @@
   left: var(--page-margin-x);
   z-index: 1000;
   padding: 0.75rem 1rem;
-  background: var(--color-bg, #fff);
+  background: var(--color-bg, #0f0e0d);
   color: var(--color-text);
   font-weight: 600;
   border-radius: var(--radius-ui);
@@ -137,7 +137,7 @@
   outline-offset: 2px;
 }
 
-/* Страница меню: базовый шрифт Qwertu — в menu.css (.menu-page) */
+/* Страница меню: базовый шрифт Default Normal — в menu.css (.menu-page) */
 
 .menu-page--loading,
 .menu-page--error {
@@ -159,7 +159,7 @@
   font-size: 1rem;
   font-weight: 600;
   color: var(--color-text);
-  background: var(--color-bg);
+  background: var(--color-bg-card);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-ui);
   cursor: pointer;
@@ -187,7 +187,7 @@
   font-size: 1rem;
   font-weight: 600;
   color: var(--color-text);
-  background: var(--color-bg);
+  background: var(--color-bg-card);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-ui);
   cursor: pointer;

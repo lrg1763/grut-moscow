@@ -51,10 +51,6 @@
     {
       "id": "kids",
       "title": "Детское меню"
-    },
-    {
-      "id": "banquet",
-      "title": "Банкетное меню"
     }
   ],
   "dishes": [
@@ -217,14 +213,6 @@
       "description": "",
       "price": "350 ₽",
       "weight": "150"
-    },
-    {
-      "sectionId": "sides",
-      "name": "Cauliflower",
-      "image": "/menu-assets/sides/cauliflower.webp",
-      "description": "",
-      "price": "290 ₽",
-      "weight": "160"
     },
     {
       "sectionId": "sides",
@@ -837,26 +825,10 @@
     },
     {
       "sectionId": "kids",
-      "name": "Mini burger with beef",
-      "image": "/menu-assets/kids/mini-burger-beef.webp",
-      "description": "",
-      "price": "450 ₽",
-      "weight": "150"
-    },
-    {
-      "sectionId": "kids",
       "name": "Caesar with chicken (kids)",
       "image": "/menu-assets/kids/caesar-chicken-kids.webp",
       "description": "",
       "price": "450 ₽",
-      "weight": "150"
-    },
-    {
-      "sectionId": "kids",
-      "name": "Mini burger with chicken",
-      "image": "/menu-assets/kids/mini-burger-chicken.webp",
-      "description": "",
-      "price": "420 ₽",
       "weight": "150"
     },
     {
@@ -869,6 +841,14 @@
     },
     {
       "sectionId": "kids",
+      "name": "Cheese sticks",
+      "image": "/menu-assets/kids/cheese-sticks.webp",
+      "description": "",
+      "price": "350 ₽",
+      "weight": "150"
+    },
+    {
+      "sectionId": "kids",
       "name": "Fruit mix",
       "image": "/menu-assets/kids/fruit-mix.webp",
       "description": "",
@@ -877,54 +857,19 @@
     },
     {
       "sectionId": "kids",
-      "name": "Cheese sticks",
-      "image": "/menu-assets/kids/cheese-sticks.webp",
+      "name": "Mini burger with beef",
+      "image": "/menu-assets/kids/mini-burger-beef.webp",
       "description": "",
-      "price": "350 ₽",
+      "price": "450 ₽",
       "weight": "150"
     },
     {
-      "sectionId": "banquet",
-      "name": "Grilled meat platter",
-      "image": "/menu-assets/banquet/meat-platter.webp",
-      "description": ""
-    },
-    {
-      "sectionId": "banquet",
-      "name": "Fried suluguni cheese",
-      "image": "/menu-assets/banquet/suluguni.webp",
-      "description": ""
-    },
-    {
-      "sectionId": "banquet",
-      "name": "Bruschetta assortment, 5 pcs",
-      "image": "/menu-assets/banquet/bruschetta-assortment.webp",
-      "description": ""
-    },
-    {
-      "sectionId": "banquet",
-      "name": "Vegetable platter",
-      "image": "/menu-assets/banquet/vegetable-platter.webp",
-      "description": ""
-    },
-    {
-      "sectionId": "banquet",
-      "name": "Herring with baby potatoes and Borodinsky bread",
-      "image": "/menu-assets/banquet/herring-baby-potatoes.webp",
-      "description": ""
-    },
-
-    {
-      "sectionId": "banquet",
-      "name": "Fruit platter",
-      "image": "/menu-assets/banquet/fruit-platter.webp",
-      "description": ""
-    },
-    {
-      "sectionId": "banquet",
-      "name": "Bread basket",
-      "image": "/menu-assets/banquet/bread-basket.webp",
-      "description": ""
+      "sectionId": "kids",
+      "name": "Mini burger with chicken",
+      "image": "/menu-assets/kids/mini-burger-chicken.webp",
+      "description": "",
+      "price": "420 ₽",
+      "weight": "150"
     },
     {
       "sectionId": "meat-poultry",

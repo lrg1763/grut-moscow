@@ -89,10 +89,10 @@
   width: fit-content;
   padding: 0.12rem 0.45rem;
   border-radius: 999px;
-  font-family: var(--font-open-sans);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-family: 'Default Normal', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.72);
   background: rgba(255, 255, 255, 0.08);

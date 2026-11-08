@@ -8,24 +8,6 @@ export const DEFAULT_MENU = { sections: [], dishes: [] }
 export const COMING_SOON_SECTION_IDS = []
 
 /** Section ids in menu.json are English and match URL hash slugs (e.g. 'meat-poultry'). */
-export const BANKET_SECTION_ID = 'banquet'
-
-export function isBanketMenuDish(dish) {
-  return dish?.sectionId === BANKET_SECTION_ID
-}
-
-export function isBanketSoonPlaceholder(dish) {
-  return isBanketMenuDish(dish) && !dish?.image
-}
-
-export function getDishImageSrc(dish) {
-  if (isBanketMenuDish(dish)) {
-    return dish?.image ? getAssetUrl(dish.image) : null
-  }
-  return getAssetUrl(dish?.image)
-}
-
-/** Legacy URL hash slugs → current section id (for reading hash). */
 export const SECTION_SLUG_TO_ID = {
   'fish-seafood': 'meat-poultry',
   ryba_moreprodukty: 'meat-poultry',
@@ -117,7 +99,7 @@ export const EVENTS_PAGE_IMAGES_MOBILE = [
   '/events/event-mobile-3.webp',
 ]
 
-/** «Банкет в GRUT — это удобно» (sorted filenames from Desktop/Банкеты). */
+/** «Банкет в Грют — это удобно» (sorted filenames from Desktop/Банкеты). */
 export const BANQUETS_CONVENIENCE_IMAGES = [
   '/banquets/convenience/convenience-1.webp',
   '/banquets/convenience/convenience-2.webp',
@@ -131,6 +113,7 @@ export const BANQUETS_CONVENIENCE_IMAGES = [
 export const BANQUET_ZONES = [
   {
     id: '60',
+    ordinal: 'Шестидесятая',
     images: [
       '/banquets/zones/zone-60/65.webp',
       '/banquets/zones/zone-60/68.webp',
@@ -139,6 +122,7 @@ export const BANQUET_ZONES = [
   },
   {
     id: '70',
+    ordinal: 'Семидесятая',
     images: [
       '/banquets/zones/zone-70/57.webp',
       '/banquets/zones/zone-70/58.webp',
@@ -147,6 +131,7 @@ export const BANQUET_ZONES = [
   },
   {
     id: '5',
+    ordinal: 'Пятая',
     images: [
       '/banquets/zones/zone-5/48.webp',
       '/banquets/zones/zone-5/53.webp',
@@ -154,6 +139,12 @@ export const BANQUET_ZONES = [
     ],
   },
 ]
+
+/** Название зоны: «Шестидесятая зона» по-русски, «Zone 60» по-английски. */
+export function getBanquetZoneLabel(zone, lang) {
+  if (!zone) return ''
+  return lang === 'ru' ? `«${zone.ordinal} зона»` : `Zone ${zone.id}`
+}
 
 export function getBanquetZonePhotoSlots(images) {
   const slots = (images ?? []).slice(0, 3)

@@ -58,7 +58,7 @@
   min-width: min(100%, 210px);
   max-width: min(calc(100vw - 2rem), 228px);
   padding: 0.35rem 0.4rem 0.45rem;
-  background: #0b0b0b;
+  background: var(--color-bg-card);
   border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: var(--radius-ui);
   box-shadow: 0 6px 22px var(--color-card-shadow);

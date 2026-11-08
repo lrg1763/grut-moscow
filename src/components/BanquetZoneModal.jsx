@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { useLangContext } from '../context/LangContext'
-import { getAssetUrl, getBanquetZonePhotoSlots } from '../constants'
+import { getAssetUrl, getBanquetZonePhotoSlots, getBanquetZoneLabel } from '../constants'
 import { translations } from '../i18n'
 
 export default function BanquetZoneModal({ zone, onClose }) {
@@ -23,7 +23,7 @@ export default function BanquetZoneModal({ zone, onClose }) {
 
   if (!zone) return null
 
-  const zoneTitle = t.banquetsZoneTitle.replace('{n}', zone.id)
+  const zoneTitle = getBanquetZoneLabel(zone, lang)
 
   return (
     <div

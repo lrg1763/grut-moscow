@@ -4,7 +4,7 @@ import { useLangContext } from '../context/LangContext'
 import { translations } from '../i18n'
 import PageSection from '../components/PageSection'
 import BanquetZoneModal from '../components/BanquetZoneModal'
-import { BANQUETS_CONVENIENCE_IMAGES, BANQUET_ZONES, getAssetUrl } from '../constants'
+import { BANQUETS_CONVENIENCE_IMAGES, BANQUET_ZONES, getAssetUrl, getBanquetZoneLabel } from '../constants'
 
 export default function BanquetsPage() {
   const { lang } = useLangContext()
@@ -61,9 +61,9 @@ export default function BanquetsPage() {
                   type="button"
                   className="banquets-page__zone-card"
                   onClick={() => setSelectedZone(zone)}
-                  aria-label={t.banquetsZoneTitle.replace('{n}', zone.id)}
+                  aria-label={getBanquetZoneLabel(zone, lang)}
                 >
-                  <span className="banquets-page__zone-number">{zone.id}</span>
+                  <span className="banquets-page__zone-number">{getBanquetZoneLabel(zone, lang)}</span>
                 </button>
               </li>
             ))}

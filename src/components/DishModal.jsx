@@ -1,6 +1,5 @@
 import { useEffect } from 'react'
 import { useLangContext } from '../context/LangContext'
-import { isBanketMenuDish } from '../constants'
 import { translations, getDishDescription, getDishName, formatDishWeight } from '../i18n'
 import PriceWithRuble from './PriceWithRuble'
 import DishPhoto from './DishPhoto'
@@ -11,7 +10,6 @@ export default function DishModal({ dish, onClose }) {
   const name = getDishName(dish, lang)
   const weightLine = formatDishWeight(dish, lang)
   const composition = getDishDescription(dish, lang)
-  const isBanket = isBanketMenuDish(dish)
 
   useEffect(() => {
     const handleEscape = (e) => {
@@ -49,14 +47,12 @@ export default function DishModal({ dish, onClose }) {
           <DishPhoto
             dish={dish}
             name={name}
-            soonLabel={t.comingSoon}
             imageWrapClassName="modal__image-wrap"
             imageClassName="modal__image"
-            soonLabelClassName="modal__soon-label"
           />
           <div className="modal__menu-content">
             <h2 className="modal__title">{name}</h2>
-            {!isBanket && weightLine && dish.price && (
+            {weightLine && dish.price && (
               <p className="modal__price-row">
                 <span className="modal__sr-only">{`${t.menuDishWeight}: `}</span>
                 <span className="modal__row-weight">{weightLine}</span>
@@ -64,13 +60,13 @@ export default function DishModal({ dish, onClose }) {
                 <PriceWithRuble className="modal__row-price" value={dish.price} />
               </p>
             )}
-            {!isBanket && weightLine && !dish.price && (
+            {weightLine && !dish.price && (
               <p className="modal__meta modal__meta--solo">
                 <span className="modal__meta-label">{t.menuDishWeight}</span>
                 <span className="modal__meta-value">{weightLine}</span>
               </p>
             )}
-            {!isBanket && !weightLine && dish.price && (
+            {!weightLine && dish.price && (
               <PriceWithRuble as="p" className="modal__price" value={dish.price} />
             )}
             {composition && (

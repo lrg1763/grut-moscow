@@ -4,7 +4,7 @@ import { translations } from '../i18n'
 import PageSection from '../components/PageSection'
 import { getAssetUrl } from '../constants'
 
-const GALLERY_COUNT = 62
+const GALLERY_COUNT = 60
 const EAGER_COUNT = 6
 
 const GALLERY_ITEMS = Array.from({ length: GALLERY_COUNT }, (_, index) => ({
