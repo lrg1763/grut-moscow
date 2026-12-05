@@ -2,7 +2,7 @@ import { useLangContext } from '../context/LangContext'
 import { translations } from '../i18n'
 import PageSection from '../components/PageSection'
 import { IconLocation, IconClock, IconPhone, IconMail } from '../components/ContactsIcons'
-import { YandexMapBlock, OSM_EMBED_URL, isYandexMapsConfigured } from '../components/YandexMapContact'
+import { YandexMapBlock, OsmMapFrame, isYandexMapsConfigured } from '../components/YandexMapContact'
 
 export default function ContactsPage() {
   const { lang } = useLangContext()
@@ -64,14 +64,7 @@ export default function ContactsPage() {
             {isYandexMapsConfigured ? (
               <YandexMapBlock mapLang={yandexMapLang} />
             ) : (
-              <iframe
-                className="contacts-page__map"
-                src={OSM_EMBED_URL}
-                title={t.contactAddress}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
+              <OsmMapFrame title={t.contactAddress} />
             )}
           </div>
         </PageSection>

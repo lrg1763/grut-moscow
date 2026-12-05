@@ -6,15 +6,28 @@ const YANDEX_MAPS_API_KEY =
 
 export const isYandexMapsConfigured = Boolean(YANDEX_MAPS_API_KEY)
 
-/* Отель Милан, Шипиловская 28А, Москва */
-const HOTEL_MILAN_LNG = 37.71515
-const HOTEL_MILAN_LAT = 55.61875
-
-/** Fallback: OpenStreetMap, если API-ключ Яндекса не задан */
-export const OSM_EMBED_URL =
-  'https://www.openstreetmap.org/export/embed.html?bbox=37.706%2C55.612%2C37.724%2C55.626&layer=mapnik&marker=55.61875%2C37.71515'
+/* Ресторан «Грют»: Москва, ул. Шипиловская, 28А (здание гостиницы «Милан») */
+export const RESTAURANT_COORDS = { lat: 55.61875, lng: 37.71515 }
 
 const MARKER_LABEL = 'ул. Шипиловская, 28A'
+
+/** Резервная карта OpenStreetMap: если ключа Яндекса нет или карта не инициализировалась */
+export const OSM_EMBED_URL =
+  'https://www.openstreetmap.org/export/embed.html?bbox=37.706%2C55.612%2C37.724%2C55.626&layer=mapnik' +
+  `&marker=${RESTAURANT_COORDS.lat}%2C${RESTAURANT_COORDS.lng}`
+
+export function OsmMapFrame({ title = MARKER_LABEL }) {
+  return (
+    <iframe
+      className="contacts-page__map"
+      src={OSM_EMBED_URL}
+      title={title}
+      allowFullScreen
+      loading="lazy"
+      referrerPolicy="no-referrer-when-downgrade"
+    />
+  )
+}
 
 function showOsmFallback(container) {
   if (!container) return
@@ -24,6 +37,7 @@ function showOsmFallback(container) {
   iframe.src = OSM_EMBED_URL
   iframe.title = MARKER_LABEL
   iframe.setAttribute('loading', 'lazy')
+  iframe.setAttribute('referrerpolicy', 'no-referrer-when-downgrade')
   container.appendChild(iframe)
 }
 
@@ -66,7 +80,7 @@ export function YandexMapBlock({ mapLang }) {
             const map = new YMap(
               container,
               {
-                location: { center: [HOTEL_MILAN_LNG, HOTEL_MILAN_LAT], zoom: 17 },
+                location: { center: [RESTAURANT_COORDS.lng, RESTAURANT_COORDS.lat], zoom: 17 },
                 showScaleInCopyrights: true,
               },
               [new YMapDefaultSchemeLayer({}), new YMapDefaultFeaturesLayer({})],
@@ -77,7 +91,10 @@ export function YandexMapBlock({ mapLang }) {
             markerEl.textContent = MARKER_LABEL
             markerEl.style.cssText =
               'padding: 6px 10px; background: var(--color-map-marker-bg); color: var(--color-map-marker-text); font-size: 12px; line-height: 1.3; border-radius: 10px; white-space: nowrap; max-width: 220px; overflow: hidden; text-overflow: ellipsis;'
-            const marker = new YMapMarker({ coordinates: [HOTEL_MILAN_LNG, HOTEL_MILAN_LAT] }, markerEl)
+            const marker = new YMapMarker(
+              { coordinates: [RESTAURANT_COORDS.lng, RESTAURANT_COORDS.lat] },
+              markerEl,
+            )
             map.addChild(marker)
           } catch (err) {
             console.error('Yandex Map init error:', err)

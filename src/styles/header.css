@@ -613,3 +613,18 @@
 .header-menu-modal__option--active {
   color: var(--color-text);
 }
+
+/* Разделы шапки и переключатель языка: заглавные буквы, дефолтный шрифт сайта */
+.header__nav-link,
+.header__menu-mobile-picker-trigger,
+.header-menu-modal__option,
+.lang-switcher,
+.lang-switcher__trigger,
+.lang-switcher__trigger-label,
+.header__menu-lang-title,
+.header__menu-lang-option,
+.header__menu-lang-trigger,
+.lang-modal__option {
+  font-family: var(--font-default);
+  text-transform: uppercase;
+}

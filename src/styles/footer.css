@@ -163,6 +163,19 @@
   color: #fff;
 }
 
+/* Десктоп: текст футера чуть крупнее */
+@media (min-width: 769px) {
+  .footer__contact,
+  .footer__phone,
+  .footer__link {
+    font-size: 1rem;
+  }
+
+  .footer__version {
+    font-size: 0.8rem;
+  }
+}
+
 .download-btn {
   display: inline-flex;
   align-items: center;
@@ -250,28 +263,16 @@
 
 .home-page__logo {
   display: block;
-  margin: 0 auto 0;
-  font-family: 'Default Normal', sans-serif;
+  margin: 0 auto -0.15em;
+  font-family: var(--font-hero-logo);
   font-weight: 400;
-  font-size: clamp(7rem, 36vw, 18rem);
+  font-size: clamp(7rem, 33vw, 19rem);
   letter-spacing: -0.02em;
   color: #fff;
   text-align: center;
   text-transform: uppercase;
   line-height: 1;
   filter: drop-shadow(0 2px 20px rgba(0, 0, 0, 0.4));
-}
-
-.home-page__title {
-  font-family: var(--font-heading-display);
-  font-size: clamp(5rem, 26vw, 13rem);
-  font-weight: 400;
-  letter-spacing: 0.12em;
-  color: #fff;
-  text-transform: uppercase;
-  margin: 0 0 0.5rem;
-  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
-  -webkit-font-smoothing: antialiased;
 }
 
 .home-page__tagline {
@@ -291,8 +292,20 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-top: -3rem;
+  margin-top: 0;
   margin-bottom: 4.5rem;
+}
+
+/* Десктоп: теглайн помещается в одну строку */
+@media (min-width: 769px) {
+  .home-page__content {
+    max-width: 920px;
+  }
+
+  .home-page__tagline {
+    max-width: none;
+    font-size: clamp(1.15rem, 2vw, 1.5rem);
+  }
 }
 
 .home-page__subline {
@@ -305,6 +318,18 @@
   text-shadow: 0 1px 10px rgba(0, 0, 0, 0.3);
   width: fit-content;
   max-width: 100%;
+}
+
+.home-page__title {
+  font-family: var(--font-heading-display);
+  font-size: clamp(5rem, 26vw, 13rem);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  color: #fff;
+  text-transform: uppercase;
+  margin: 0 0 0.5rem;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+  -webkit-font-smoothing: antialiased;
 }
 
 .home-page__actions {

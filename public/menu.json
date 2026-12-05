@@ -115,7 +115,7 @@
       "name": "Chicken breast shashlik",
       "image": "/menu-assets/grill/chicken-shashlik.webp",
       "description": "",
-      "price": "790 ₽",
+      "price": "770 ₽",
       "weight": "270"
     },
     {
@@ -123,7 +123,7 @@
       "name": "Beef lyulya-kebab",
       "image": "/menu-assets/grill/lulya-beef.webp",
       "description": "",
-      "price": "1500 ₽",
+      "price": "1350 ₽",
       "weight": "270"
     },
     {
@@ -132,7 +132,7 @@
       "image": "/menu-assets/grill/lulya-lamb.webp",
       "description": "",
       "price": "1500 ₽",
-      "weight": "210"
+      "weight": "270"
     },
     {
       "sectionId": "grill",
@@ -148,7 +148,7 @@
       "image": "/menu-assets/grill/meat-platter.webp",
       "description": "",
       "price": "12000 ₽",
-      "weight": "1510"
+      "weight": "1050"
     },
     {
       "sectionId": "grill",
@@ -164,7 +164,7 @@
       "image": "/menu-assets/grill/tuna-steak.webp",
       "description": "",
       "price": "1250 ₽",
-      "weight": "250"
+      "weight": "210"
     },
     {
       "sectionId": "grill",
@@ -172,7 +172,7 @@
       "image": "/menu-assets/grill/dorado.webp",
       "description": "",
       "price": "1999 ₽",
-      "weight": "450"
+      "weight": "300"
     },
     {
       "sectionId": "grill",
@@ -227,15 +227,15 @@
       "name": "Mashed potatoes with spinach",
       "image": "/menu-assets/sides/mashed-potato-spinach.webp",
       "description": "",
-      "price": "300 ₽",
-      "weight": "160"
+      "price": "350 ₽",
+      "weight": "150"
     },
     {
       "sectionId": "sides",
       "name": "French fries",
       "image": "/menu-assets/sides/fries.webp",
       "description": "",
-      "price": "300 ₽",
+      "price": "299 ₽",
       "weight": "150"
     },
     {
@@ -251,14 +251,15 @@
       "name": "Boiled rice",
       "image": "/menu-assets/sides/rice.webp",
       "description": "",
-      "price": "250 ₽"
+      "price": "250 ₽",
+      "weight": "150"
     },
     {
       "sectionId": "grill",
       "name": "GRUT burger with beef and cheddar",
       "image": "/menu-assets/grill/burger-beef.webp",
       "description": "",
-      "price": "999 ₽",
+      "price": "1200 ₽",
       "weight": "350"
     },
     {
@@ -275,7 +276,7 @@
       "image": "/menu-assets/pasta/fettuccine-seafood.webp",
       "description": "",
       "price": "999 ₽",
-      "weight": "350"
+      "weight": "320"
     },
     {
       "sectionId": "pasta",
@@ -283,7 +284,7 @@
       "image": "/menu-assets/pasta/tagliatelle-chicken-pesto.webp",
       "description": "",
       "price": "850 ₽",
-      "weight": "350"
+      "weight": "320"
     },
     {
       "sectionId": "pasta",
@@ -315,7 +316,7 @@
       "image": "/menu-assets/meat-poultry/beef-stroganoff.webp",
       "description": "",
       "price": "1300 ₽",
-      "weight": "350"
+      "weight": "300"
     },
     {
       "sectionId": "meat-poultry",
@@ -432,14 +433,6 @@
     },
     {
       "sectionId": "desserts",
-      "name": "Berry millefeuille with mango-passion fruit sauce",
-      "image": "/menu-assets/desserts/berry-millefeuille.webp",
-      "description": "",
-      "price": "650 ₽",
-      "weight": "200"
-    },
-    {
-      "sectionId": "desserts",
       "name": "Chocolate fondant with vanilla ice cream",
       "image": "/menu-assets/desserts/fondant.webp",
       "description": "",
@@ -476,7 +469,7 @@
       "image": "/menu-assets/desserts/carrot-cake.webp",
       "description": "",
       "price": "400 ₽",
-      "weight": "130"
+      "weight": "150"
     },
     {
       "sectionId": "desserts",
@@ -484,7 +477,7 @@
       "image": "/menu-assets/desserts/ice-cream.webp",
       "description": "",
       "price": "270 ₽",
-      "weight": "50"
+      "weight": "100"
     },
     {
       "sectionId": "desserts",
@@ -525,7 +518,7 @@
       "image": "/menu-assets/appetizers/lobio.webp",
       "description": "",
       "price": "660 ₽",
-      "weight": "230"
+      "weight": "215"
     },
     {
       "sectionId": "appetizers",
@@ -533,7 +526,7 @@
       "image": "/menu-assets/appetizers/chicken-pate.webp",
       "description": "",
       "price": "550 ₽",
-      "weight": "210"
+      "weight": "160"
     },
     {
       "sectionId": "appetizers",
@@ -557,14 +550,14 @@
       "image": "/menu-assets/appetizers/eggplant-oyster.webp",
       "description": "",
       "price": "700 ₽",
-      "weight": "340"
+      "weight": "100"
     },
     {
       "sectionId": "appetizers",
       "name": "Fried suluguni cheese with tkemali sauce",
       "image": "/menu-assets/appetizers/suluguni.webp",
       "description": "",
-      "price": "600 ₽",
+      "price": "660 ₽",
       "weight": "200"
     },
     {
@@ -581,14 +574,14 @@
       "image": "/menu-assets/appetizers/tartar-tuna.webp",
       "description": "",
       "price": "880 ₽",
-      "weight": "180"
+      "weight": "100"
     },
     {
       "sectionId": "appetizers",
       "name": "Wagyu beef tartare",
       "image": "/menu-assets/appetizers/tartar-beef.webp",
       "description": "",
-      "price": "990 ₽",
+      "price": "999 ₽",
       "weight": "120"
     },
     {
@@ -604,8 +597,8 @@
       "name": "Eggplant «Parmigiano»",
       "image": "/menu-assets/appetizers-party/eggplant-parmigiano.webp",
       "description": "",
-      "price": "700 ₽",
-      "weight": "290"
+      "price": "850 ₽",
+      "weight": "210"
     },
     {
       "sectionId": "appetizers-party",
@@ -637,7 +630,7 @@
       "image": "/menu-assets/appetizers-party/cheese-assortment.webp",
       "description": "Chechil, Maasdam, Parmesan, Caciotta, Mont d'Or, Camembert, Tête de Moine",
       "price": "1650 ₽",
-      "weight": "260"
+      "weight": "360"
     },
     {
       "sectionId": "appetizers-party",
@@ -652,7 +645,7 @@
       "name": "Meat assortment",
       "image": "/menu-assets/appetizers-party/meat-assortment.webp",
       "description": "Bresaola, roast beef, beef brisket, tongue, chicken roll",
-      "price": "3000 ₽",
+      "price": "1900 ₽",
       "weight": "290"
     },
     {
@@ -708,7 +701,7 @@
       "name": "Caesar with chicken",
       "image": "/menu-assets/salads/caesar-chicken.webp",
       "description": "",
-      "price": "770 ₽",
+      "price": "870 ₽",
       "weight": "200"
     },
     {
@@ -725,7 +718,7 @@
       "image": "/menu-assets/soups/tom-yam.webp",
       "description": "",
       "price": "990 ₽",
-      "weight": "550"
+      "weight": "350"
     },
     {
       "sectionId": "soups",
@@ -781,7 +774,7 @@
       "image": "/menu-assets/bread/bread-basket.webp",
       "description": "",
       "price": "250 ₽",
-      "weight": "160"
+      "weight": "150"
     },
     {
       "sectionId": "kids",
@@ -877,7 +870,7 @@
       "image": "/menu-assets/beer-snacks/two-comrades.webp",
       "description": "Chicken wings in Jack Daniel's sauce, chicken sausages, garlic croutons, mini lamb chebureki, spring rolls, onion rings, duo of sauces",
       "price": "2500 ₽",
-      "weight": "960"
+      "weight": "950"
     },
     {
       "sectionId": "beer-snacks",
@@ -885,14 +878,14 @@
       "image": "/menu-assets/beer-snacks/chicken-wings.webp",
       "description": "",
       "price": "760 ₽",
-      "weight": "350"
+      "weight": "540"
     },
     {
       "sectionId": "beer-snacks",
       "name": "Beef jerky",
       "image": "/menu-assets/beer-snacks/dried-meat.webp",
       "description": "",
-      "price": "600 ₽",
+      "price": "660 ₽",
       "weight": "60"
     },
     {
@@ -900,7 +893,7 @@
       "name": "Fried/boiled shrimp",
       "image": "/menu-assets/beer-snacks/shrimp-boiled-fried.webp",
       "description": "",
-      "price": "550 ₽",
+      "price": "555 ₽",
       "weight": "100"
     },
     {

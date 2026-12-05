@@ -46,6 +46,11 @@
   /* Заголовки страниц и секций (Default Normal) */
   --font-heading-display: 'Default Normal', var(--font-open-sans), system-ui, sans-serif;
   --font-header: 'Open Sans Header', var(--font-open-sans);
+  /* Дефолтный шрифт сайта — используется в навигации шапки */
+  --font-default: 'Opinion Pro Condensed', sans-serif;
+  /* Главная: надпись ГРЮТ */
+  /* Главная: надпись ГРЮТ (узкий шрифт с кириллицей) */
+  --font-hero-logo: 'Bebas Neue Pro', var(--font-open-sans), sans-serif;
   --radius-ui: 10px;
   /* Равные отступы между пунктами навигации и языком в шапке (десктоп) */
   --header-nav-gap: 1.125rem;
